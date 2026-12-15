@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Discover Aurelia Retreat, a luxury mountain and lakeside sanctuary where nature meets refined elegance.">
+
+    <title>Reservations | Aurelia Retreat</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- External Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- External JavaScript -->
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header and Navigation -->
+    <header class="site-header">
+
+        <a href="index.html" class="logo">
+            <span class="logo-name">AURELIA</span>
+            <span class="logo-subtitle">RETREAT</span>
+        </a>
+        <!-- Mobile Menu Button -->
+        
+<button class="menu-toggle"
+type="button"
+aria-label="Open navigation menu"
+aria-expanded="false"
+aria-controls="main-navigation">
+<span></span>
+<span></span>
+<span></span>
+</button>
+
+<nav class="navigation" id="main-navigation" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="accommodations.html">Stay</a></li>
+                <li><a href="experiences.html">Experiences</a></li>
+                <li><a href="dining.html">Dining</a></li>
+                <li><a href="wellness.html">Wellness</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <a href="reservations.html" class="reserve-button" aria-current="page">
+            Reserve Your Stay
+        </a>
+
+    </header>
+
+    <main>
+            <!-- Reservations Hero -->
+<section class="reservations-hero">
+
+    <div class="stay-hero-content">
+
+        <p class="eyebrow">YOUR ESCAPE AWAITS</p>
+
+        <h1>
+            Somewhere extraordinary.<br>
+            <em>Somewhere yours.</em>
+        </h1>
+
+        <p class="hero-description">
+            Leave the everyday behind. Discover a place
+            where time slows down, nature surrounds you,
+            and every moment belongs to you.
+        </p>
+
+        <a href="#reservations" class="hero-button">
+            Plan Your Stay
+        </a>
+
+    </div>
+
+</section>
+
+<!-- Reservations Introduction -->
+<section class="stay-intro" id="reservations">
+
+    <div class="section-line"></div>
+
+    <p class="eyebrow">YOUR JOURNEY STARTS HERE</p>
+
+    <h2>
+        A stay to remember.<br>
+        <em>An escape to treasure.</em>
+    </h2>
+
+    <p>
+        From intimate woodland retreats to breathtaking
+        lakeside suites, discover your perfect sanctuary.
+        Choose your dates, personalize your stay, and
+        let us take care of the extraordinary details.
+    </p>
+
+</section>
+
+<!-- Reservation Form Section -->
+<section class="reservation-section">
+
+    <form id="reservation-form" class="reservation-form">
+
+        <p class="eyebrow">MAKE IT YOUR OWN</p>
+
+        <h2>Design your <em>escape.</em></h2>
+
+        <!-- Stay Details -->
+        <h3 class="reservation-heading">01 / Your Stay</h3>
+
+        <div class="reservation-row">
+
+            <div class="form-group">
+                <label for="check-in">Check-in Date</label>
+                <input type="date" id="check-in"
+                       name="check-in" required>
+            </div>
+
+            <div class="form-group">
+                <label for="check-out">Check-out Date</label>
+                <input type="date" id="check-out"
+                       name="check-out" required>
+            </div>
+
+        </div>
+
+        <div class="form-group">
+            <label for="accommodation">Accommodation</label>
+
+            <select id="accommodation"
+                    name="accommodation" required>
+
+                <option value="">Choose your sanctuary</option>
+                <option value="woodland">Woodland Room</option>
+                <option value="lakeside">Lakeside Suite</option>
+                <option value="residence">Aurelia Residence</option>
+
+            </select>
+        </div>
+
+        <div class="reservation-row">
+
+            <div class="form-group">
+                <label for="adults">Adults</label>
+
+                <select id="adults" name="adults" required>
+                    <option value="" disabled>Select number of adults</option>
+                    <option value="1">1 Adult</option>
+                    <option value="2" selected>2 Adults</option>
+                    <option value="3">3 Adults</option>
+                    <option value="4">4 Adults</option>
+                    <option value="5">5 Adults</option>
+                    <option value="6">6 Adults</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="children">Children</label>
+
+                <select id="children" name="children">
+                    <option value="0">No Children</option>
+                    <option value="1">1 Child</option>
+                    <option value="2">2 Children</option>
+                    <option value="3">3 Children</option>
+                    <option value="4">4 Children</option>
+                </select>
+            </div>
+
+        </div>
+
+        <!-- Guest Information -->
+        <h3 class="reservation-heading">02 / Your Details</h3>
+
+        <div class="reservation-row">
+
+            <div class="form-group">
+                <label for="first-name">First Name</label>
+                <input type="text" id="first-name"
+                       name="first-name"
+                       placeholder="First name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="last-name">Last Name</label>
+                <input type="text" id="last-name"
+                       name="last-name"
+                       placeholder="Last name" required>
+            </div>
+
+        </div>
+
+        <div class="form-group">
+            <label for="guest-email">Email Address</label>
+            <input type="email" id="guest-email"
+                   name="guest-email"
+                   placeholder="Your email address" required>
+        </div>
+
+        <div class="form-group">
+            <label for="guest-phone">Phone Number</label>
+            <input type="tel" id="guest-phone"
+                   name="guest-phone"
+                   placeholder="Your phone number">
+        </div>
+
+        <!-- Special Requests -->
+        <h3 class="reservation-heading">
+            03 / Make It Special
+        </h3>
+
+        <div class="form-group">
+            <label for="special-requests">
+                Special Requests (Optional)
+            </label>
+
+            <textarea id="special-requests"
+                      name="special-requests"
+                      rows="5"
+                      placeholder="Anniversaries, dietary preferences, or anything that would make your stay extraordinary..."></textarea>
+        </div>
+
+        <button type="submit" class="reservation-submit">
+            Request Your Reservation &rarr;
+        </button>
+
+        <p id="reservation-feedback" role="status"></p>
+
+    </form>
+
+    <!-- Reservation Summary -->
+    <aside class="reservation-summary">
+
+        <img src="images/lakeside-suite.jpg"
+             alt="Elegant lakeside accommodation at Aurelia Retreat"
+             loading="lazy">
+
+        <div class="reservation-summary-content">
+
+            <p class="eyebrow">YOUR PRIVATE RETREAT</p>
+
+            <h2>Your <em>stay.</em></h2>
+
+            <div class="summary-item">
+                <span>Accommodation</span>
+                <strong id="summary-room">Not selected</strong>
+            </div>
+
+            <div class="summary-item">
+                <span>Duration</span>
+                <strong id="summary-nights">0 nights</strong>
+            </div>
+
+            <div class="summary-item">
+                <span>Guests</span>
+                <strong id="summary-guests">2 Adults</strong>
+            </div>
+
+            <div class="summary-item">
+                <span>Nightly Rate</span>
+                <strong id="summary-rate">$0.00</strong>
+            </div>
+
+            <div class="summary-total">
+                <span>Estimated Total</span>
+                <strong id="summary-total">$0.00</strong>
+            </div>
+
+            <p class="reservation-note">
+                Estimated accommodation cost in USD,
+                excluding taxes and additional services.
+                This is a demonstration reservation system.
+            </p>
+
+        </div>
+
+    </aside>
+
+</section>
+
+</main>
+
+    <!-- Website Footer -->
+<footer class="site-footer">
+
+    <div class="footer-grid">
+
+        <!-- Brand Information -->
+        <div class="footer-brand">
+
+            <a href="index.html" class="logo">
+                <span class="logo-name">AURELIA</span>
+                <span class="logo-subtitle">RETREAT</span>
+            </a>
+
+            <p class="footer-tagline">
+                Somewhere between nature and luxury.
+            </p>
+
+            <p class="footer-description">
+                A sanctuary for slower days, meaningful
+                moments, and extraordinary escapes.
+            </p>
+
+        </div>
+
+        <!-- Explore Links -->
+        <div class="footer-links">
+
+            <h3>Explore</h3>
+
+            <ul>
+                <li><a href="index.html">Our Retreat</a></li>
+                <li><a href="accommodations.html">Accommodations</a></li>
+                <li><a href="experiences.html">Experiences</a></li>
+                <li><a href="dining.html">Dining</a></li>
+                <li><a href="wellness.html">Wellness</a></li>
+            </ul>
+
+        </div>
+
+        <!-- Guest Services -->
+        <div class="footer-links">
+
+            <h3>Guest Services</h3>
+
+            <ul>
+                <li><a href="reservations.html">Reservations</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="credits.html">Photo Credits</a></li>
+            </ul>
+
+        </div>
+
+        <!-- Newsletter -->
+        <div class="footer-newsletter">
+
+            <h3>Letters from Aurelia</h3>
+
+            <p>
+                A little inspiration for your next escape.
+            </p>
+
+            <form class="newsletter-form" id="newsletter-form">
+
+                <input type="email"
+                       name="email"
+                       placeholder="Your email address"
+                       aria-label="Your email address"
+                       required>
+
+                <button type="submit">
+                    Subscribe &rarr;
+                </button>
+
+            </form>
+
+            <p id="newsletter-message" aria-live="polite"></p>
+
+        </div>
+
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+
+        <p>
+            &copy; 2026 Aurelia Retreat. All rights reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+</body>
+</html>

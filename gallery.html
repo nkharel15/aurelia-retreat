@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Discover Aurelia Retreat, a luxury mountain and lakeside sanctuary where nature meets refined elegance.">
+
+    <title>Gallery | Aurelia Retreat</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- External Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- External JavaScript -->
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header and Navigation -->
+    <header class="site-header">
+
+        <a href="index.html" class="logo">
+            <span class="logo-name">AURELIA</span>
+            <span class="logo-subtitle">RETREAT</span>
+        </a>
+        <!-- Mobile Menu Button -->
+        
+<button class="menu-toggle"
+type="button"
+aria-label="Open navigation menu"
+aria-expanded="false"
+aria-controls="main-navigation">
+<span></span>
+<span></span>
+<span></span>
+</button>
+
+<nav class="navigation" id="main-navigation" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="accommodations.html">Stay</a></li>
+                <li><a href="experiences.html">Experiences</a></li>
+                <li><a href="dining.html">Dining</a></li>
+                <li><a href="wellness.html">Wellness</a></li>
+                <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <a href="reservations.html" class="reserve-button">
+            Reserve Your Stay
+        </a>
+
+    </header>
+
+    <main>
+            <!-- Gallery Hero Section -->
+<section class="gallery-hero">
+
+    <div class="stay-hero-content">
+
+        <p class="eyebrow">
+            A GLIMPSE INTO AURELIA
+        </p>
+
+        <h1>
+            Moments captured.<br>
+            <em>Memories imagined.</em>
+        </h1>
+
+        <p class="hero-description">
+            Discover the beauty, quiet details, and
+            unforgettable surroundings that make
+            Aurelia Retreat a place unlike any other.
+        </p>
+
+        <a href="#gallery" class="hero-button">
+            Discover Our Gallery
+        </a>
+
+    </div>
+
+</section>
+
+<!-- Gallery Introduction -->
+<section class="stay-intro" id="gallery">
+
+    <div class="section-line"></div>
+
+    <p class="eyebrow">THROUGH OUR LENS</p>
+
+    <h2>
+        Beauty in every detail.<br>
+        <em>A story in every frame.</em>
+    </h2>
+
+    <p>
+        From mist-covered mountains and tranquil waters
+        to thoughtfully designed interiors and intimate
+        dining experiences, explore the moments and
+        spaces that define the spirit of Aurelia Retreat.
+        Imagine yourself here.
+    </p>
+
+</section>
+
+<!-- Photo Gallery -->
+<div class="gallery-section">
+
+    <!-- Gallery Filters -->
+    <div class="gallery-filters">
+
+        <button type="button" class="filter-btn active"
+                data-filter="all">All</button>
+
+        <button type="button" class="filter-btn"
+                data-filter="nature">Nature</button>
+
+        <button type="button" class="filter-btn"
+                data-filter="stay">Accommodations</button>
+
+        <button type="button" class="filter-btn"
+                data-filter="dining">Dining</button>
+
+        <button type="button" class="filter-btn"
+                data-filter="wellness">Wellness</button>
+
+    </div>
+
+    <!-- Gallery Images -->
+    <div class="gallery-grid">
+
+        <figure class="gallery-item" data-category="nature">
+            <img src="images/alpine-lake.jpg"
+                 alt="Peaceful alpine lake" loading="lazy">
+            <figcaption>Alpine Serenity</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="stay">
+            <img src="images/luxury-suite.jpg"
+                 alt="Elegant luxury suite" loading="lazy">
+            <figcaption>Refined Comfort</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="dining">
+            <img src="images/fine-dining.jpg"
+                 alt="Beautifully presented fine dining dish" loading="lazy">
+            <figcaption>A Taste of Aurelia</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="wellness">
+            <img src="images/spa-treatment.jpg"
+                 alt="Peaceful spa treatment room" loading="lazy">
+            <figcaption>The Art of Relaxation</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="nature">
+            <img src="images/misty-mountains.jpg"
+                 alt="Misty mountain landscape" loading="lazy">
+            <figcaption>Into the Mountains</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="stay">
+            <img src="images/lakeside-suite.jpg"
+                 alt="Luxury lakeside suite" loading="lazy">
+            <figcaption>Lakeside Living</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="dining">
+            <img src="images/lakeside-breakfast.jpg"
+                 alt="Breakfast table overlooking nature" loading="lazy">
+            <figcaption>Slow Mornings</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="wellness">
+            <img src="images/meditation-garden.jpg"
+                 alt="Tranquil meditation garden" loading="lazy">
+            <figcaption>Moments of Stillness</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="stay">
+            <img src="images/aurelia-residence.jpg"
+                 alt="Beautiful private residence" loading="lazy">
+            <figcaption>A Place of Your Own</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="dining">
+            <img src="images/fireside-lounge.jpg"
+                 alt="Elegant fireside lounge" loading="lazy">
+            <figcaption>Fireside Evenings</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="wellness">
+            <img src="images/wellness-spa.jpg"
+                 alt="Outdoor pool with mountain views" loading="lazy">
+            <figcaption>Rest and Renewal</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="nature">
+            <img src="images/lakeside-view.jpg"
+                 alt="Scenic lakeside landscape" loading="lazy">
+            <figcaption>Beyond the Ordinary</figcaption>
+        </figure>
+
+    </div>
+
+</div>
+
+        <!-- Closing Gallery Section -->
+<section class="stay-cta">
+
+    <span class="stay-cta-line"></span>
+
+    <p class="stay-cta-label">
+        YOUR STORY BEGINS HERE
+    </p>
+
+    <h2>Beyond the photographs.
+        <em>Experience it yourself.</em>
+    </h2>
+
+    <p class="stay-cta-description">
+        Some moments are too beautiful to simply imagine.
+        Discover the extraordinary surroundings, quiet
+        comforts, and timeless experiences that await
+        you at Aurelia Retreat.
+    </p>
+
+    <a href="reservations.html" class="stay-cta-button">
+        Reserve Your Escape &rarr;
+    </a>
+
+</section>
+
+<!-- Gallery Lightbox -->
+<div class="lightbox" id="gallery-lightbox"
+     role="dialog" aria-modal="true"
+     aria-label="Enlarged gallery photograph"
+     hidden>
+
+    <button type="button" class="lightbox-close"
+            aria-label="Close image">
+        &times;
+    </button>
+
+    <img id="lightbox-image" src="images/alpine-lake.jpg" alt="Alpine lake surrounded by mountains">
+
+    <p id="lightbox-caption"></p>
+
+</div>
+
+</main>
+
+    <!-- Website Footer -->
+<footer class="site-footer">
+
+    <div class="footer-grid">
+
+        <!-- Brand Information -->
+        <div class="footer-brand">
+
+            <a href="index.html" class="logo">
+                <span class="logo-name">AURELIA</span>
+                <span class="logo-subtitle">RETREAT</span>
+            </a>
+
+            <p class="footer-tagline">
+                Somewhere between nature and luxury.
+            </p>
+
+            <p class="footer-description">
+                A sanctuary for slower days, meaningful
+                moments, and extraordinary escapes.
+            </p>
+
+        </div>
+
+        <!-- Explore Links -->
+        <div class="footer-links">
+
+            <h3>Explore</h3>
+
+            <ul>
+                <li><a href="index.html">Our Retreat</a></li>
+                <li><a href="accommodations.html">Accommodations</a></li>
+                <li><a href="experiences.html">Experiences</a></li>
+                <li><a href="dining.html">Dining</a></li>
+                <li><a href="wellness.html">Wellness</a></li>
+            </ul>
+
+        </div>
+
+        <!-- Guest Services -->
+        <div class="footer-links">
+
+            <h3>Guest Services</h3>
+
+            <ul>
+                <li><a href="reservations.html">Reservations</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="credits.html">Photo Credits</a></li>
+            </ul>
+
+        </div>
+
+        <!-- Newsletter -->
+        <div class="footer-newsletter">
+
+            <h3>Letters from Aurelia</h3>
+
+            <p>
+                A little inspiration for your next escape.
+            </p>
+
+            <form class="newsletter-form" id="newsletter-form">
+
+                <input type="email"
+                       name="email"
+                       placeholder="Your email address"
+                       aria-label="Your email address"
+                       required>
+
+                <button type="submit">
+                    Subscribe &rarr;
+                </button>
+
+            </form>
+
+            <p id="newsletter-message" aria-live="polite"></p>
+
+        </div>
+
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+
+        <p>
+            &copy; 2026 Aurelia Retreat. All rights reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+</body>
+</html>

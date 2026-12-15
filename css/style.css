@@ -1,0 +1,5796 @@
+/* ========================================
+   AURELIA RETREAT
+   Designed by Nisha Kharel
+   ITC 2400 Signature Assignment
+======================================== */
+
+/* Brand Colors and Typography */
+:root {
+    --forest: #243C32;
+    --ivory: #F5F1E8;
+    --gold: #A48B60;
+    --sand: #C8B9A5;
+    --charcoal: #252525;
+    --heading-font: 'Cormorant Garamond', Georgia, serif;
+    --body-font: 'Montserrat', Arial, sans-serif;
+}
+
+/* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--ivory);
+    color: var(--forest);
+    font-family: var(--body-font);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* ========================================
+   HEADER AND NAVIGATION
+======================================== */
+
+.site-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    padding: 28px 5%;
+    color: var(--ivory);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Resort Branding */
+.logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    line-height: 1.2;
+}
+
+.logo-name {
+    font-family: var(--heading-font);
+    font-size: 32px;
+    font-weight: 500;
+    letter-spacing: 7px;
+}
+
+.logo-subtitle {
+    font-size: 10px;
+    letter-spacing: 8px;
+    margin-top: 6px;
+}
+
+/* Navigation Links */
+.navigation ul {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+}
+
+.navigation a {
+    position: relative;
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding-bottom: 8px;
+}
+
+.navigation a::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background-color: var(--gold);
+    transition: width 0.4s ease;
+}
+
+.navigation a:hover::after,
+.navigation a[aria-current="page"]::after {
+    width: 100%;
+}
+
+/* Reservation Button */
+.reserve-button {
+    border: 1px solid var(--ivory);
+    padding: 13px 20px;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    white-space: nowrap;
+    transition: all 0.4s ease;
+}
+
+.reserve-button:hover {
+    background-color: var(--ivory);
+    color: var(--forest);
+}
+
+/* ========================================
+   HERO SECTION
+======================================== */
+
+.hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 160px 25px 120px;
+
+    background-color: var(--forest);
+    background-image:
+        linear-gradient(
+            rgba(15, 30, 24, 0.35),
+            rgba(15, 30, 24, 0.55)
+        ),
+        url('../images/alpine-lake.jpg');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: var(--ivory);
+}
+
+.hero-content {
+    max-width: 1000px;
+    animation: fadeUp 1.8s ease both;
+}
+
+.eyebrow {
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: var(--heading-font);
+    font-size: clamp(60px, 8vw, 120px);
+    font-weight: 400;
+    line-height: 0.98;
+    letter-spacing: -2px;
+    margin-bottom: 30px;
+}
+
+.hero h1 em {
+    font-weight: 400;
+}
+
+.hero-description {
+    max-width: 540px;
+    margin: 0 auto 40px;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 2;
+    letter-spacing: 0.5px;
+}
+
+/* Hero Call-to-Action */
+.hero-button {
+    display: inline-block;
+    background-color: var(--ivory);
+    color: var(--forest);
+    padding: 18px 35px;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: all 0.4s ease;
+}
+
+.hero-button:hover {
+    background-color: var(--gold);
+    color: var(--charcoal);
+    transform: translateY(-3px);
+}
+
+/* Scroll Indicator */
+.scroll-indicator {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    font-size: 9px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.scroll-indicator span {
+    font-size: 23px;
+    font-weight: 300;
+    animation: floatArrow 2s ease-in-out infinite;
+}
+
+/* ========================================
+   WELCOME SECTION
+======================================== */
+
+.welcome-section {
+    padding: 120px 8%;
+    text-align: center;
+    background-color: var(--ivory);
+}
+
+.welcome-content {
+    max-width: 800px;
+    margin: auto;
+}
+
+.welcome-section .eyebrow {
+    color: #80683F;
+}
+
+.welcome-section h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(42px, 5vw, 75px);
+    font-weight: 400;
+    line-height: 1.1;
+    margin-bottom: 35px;
+}
+
+.welcome-section p:not(.eyebrow) {
+    max-width: 650px;
+    margin: 0 auto 20px;
+    color: #66645C;
+    line-height: 2.1;
+}
+
+.text-link {
+    display: inline-block;
+    margin-top: 25px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--gold);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+.text-link:hover {
+    color: #80683F;
+}
+
+/* ========================================
+   FOOTER
+======================================== */
+
+.site-footer {
+    background-color: var(--forest);
+    color: var(--ivory);
+    padding: 65px 8% 35px;
+    text-align: center;
+}
+
+.footer-brand {
+    margin-bottom: 35px;
+}
+
+.footer-brand .logo-name {
+    font-size: 38px;
+}
+
+.footer-brand p:last-child {
+    font-family: var(--heading-font);
+    font-size: 22px;
+    font-style: italic;
+    margin-top: 20px;
+}
+
+.site-footer > p {
+    font-size: 10px;
+    letter-spacing: 1px;
+    opacity: 0.8;
+    margin-top: 10px;
+}
+
+/* ========================================
+   ANIMATIONS
+======================================== */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes floatArrow {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(7px);
+    }
+}
+/* ========================================
+   EDITORIAL RESORT EXPERIENCE
+======================================== */
+
+.editorial-section {
+    padding: 30px 8% 130px;
+    background-color: var(--ivory);
+}
+
+.editorial-grid {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: clamp(30px, 8vw, 110px);
+    align-items: center;
+}
+
+/* Large Resort Photograph */
+.editorial-main-image {
+    position: relative;
+    margin: 0;
+}
+
+.image-wrapper {
+    overflow: hidden;
+}
+
+.editorial-main-image img {
+    width: 100%;
+    height: clamp(400px, 48vw, 680px);
+    object-fit: cover;
+    object-position: center;
+    transition: transform 1.2s ease;
+}
+
+/* Subtle Image Zoom */
+.image-wrapper:hover img {
+    transform: scale(1.05);
+}
+
+/* Editorial Image Captions */
+.editorial-section figcaption {
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #80683F;
+    margin-top: 15px;
+}
+
+/* Editorial Text Content */
+.editorial-content {
+    padding-top: 50px;
+}
+
+.decorative-line {
+    display: block;
+    width: 55px;
+    height: 1px;
+    background-color: var(--gold);
+    margin-bottom: 30px;
+}
+
+.editorial-content .eyebrow {
+    color: #80683F;
+    margin-bottom: 20px;
+}
+
+.editorial-content h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(42px, 4.5vw, 72px);
+    font-weight: 400;
+    line-height: 1.05;
+    margin-bottom: 25px;
+}
+
+.editorial-content h2 em {
+    font-weight: 400;
+}
+
+.editorial-description {
+    font-size: 14px;
+    line-height: 2.1;
+    color: #66645C;
+    margin-bottom: 35px;
+    max-width: 450px;
+}
+
+/* Smaller Lakeside Photograph */
+.editorial-small-image {
+    width: 85%;
+    margin: 0 0 0 auto;
+}
+
+.editorial-small-image img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    transition: transform 1.2s ease;
+}
+
+.editorial-content .text-link {
+    margin-top: 35px;
+}
+
+/* =========================================
+   SIGNATURE EXPERIENCES SECTION
+========================================= */
+
+.signature-section {
+    background-color: var(--forest);
+    color: var(--ivory);
+    padding: 120px 8% 140px;
+}
+
+/* Section Heading */
+
+.signature-heading {
+    max-width: 850px;
+    margin: 0 auto 80px;
+    text-align: center;
+}
+
+.signature-heading .eyebrow {
+    color: #c4ad80;
+    margin-bottom: 25px;
+}
+
+.signature-heading h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(42px, 5vw, 76px);
+    font-weight: 400;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.signature-description {
+    max-width: 550px;
+    margin: 0 auto;
+    font-size: 14px;
+    line-height: 1.9;
+    color: #d2d5ca;
+}
+
+/* Three-Column Editorial Layout */
+
+.signature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 45px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Staggered Middle Card */
+
+.signature-card:nth-child(2) {
+    margin-top: 75px;
+}
+
+/* Experience Photography */
+
+.signature-image {
+    display: block;
+    overflow: hidden;
+    margin-bottom: 28px;
+}
+
+.signature-image img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    transition: transform 1.2s ease;
+}
+
+.signature-image:hover img {
+    transform: scale(1.07);
+}
+
+/* Card Typography */
+
+.signature-number {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #c4ad80;
+    margin-bottom: 18px;
+}
+
+.signature-card h3 {
+    font-family: var(--heading-font);
+    font-size: clamp(30px, 3vw, 44px);
+    font-weight: 400;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.signature-card p {
+    font-size: 13px;
+    line-height: 1.9;
+    color: #d2d5ca;
+    margin-bottom: 25px;
+}
+
+/* Elegant Text Links */
+
+.signature-link {
+    display: inline-block;
+    color: #c4ad80;
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #c4ad80;
+    transition: color 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.signature-link:hover {
+    color: var(--ivory);
+    border-color: var(--ivory);
+}
+
+/* Tablet Layout */
+
+
+
+/* Mobile Layout */
+
+
+
+/* =========================================
+   IMMERSIVE NATURE SECTION
+========================================= */
+
+.nature-section {
+    position: relative;
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 100px 25px;
+
+    background-color: var(--forest);
+    background-image:
+        linear-gradient(
+            rgba(15, 30, 24, 0.35),
+            rgba(15, 30, 24, 0.60)
+        ),
+        url('../images/misty-mountains.jpg');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    color: var(--ivory);
+}
+
+/* Nature Content */
+
+.nature-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.nature-content .eyebrow {
+    color: #e0cba4;
+    margin-bottom: 25px;
+}
+
+/* Decorative Gold Line */
+
+.nature-line {
+    display: block;
+    width: 1px;
+    height: 50px;
+    background-color: #c4ad80;
+    margin: 0 auto 30px;
+}
+
+/* Nature Heading */
+
+.nature-content h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(48px, 6.5vw, 100px);
+    font-weight: 400;
+    line-height: 1.05;
+    margin-bottom: 30px;
+}
+
+/* Nature Description */
+
+.nature-description {
+    max-width: 520px;
+    margin: 0 auto 40px;
+    font-size: 15px;
+    line-height: 1.9;
+    color: #f0ede5;
+}
+
+/* Transparent Button */
+
+.nature-button {
+    display: inline-block;
+    padding: 20px 32px;
+    border: 1px solid var(--ivory);
+    color: var(--ivory);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: background-color 0.4s ease,
+                color 0.4s ease;
+}
+
+.nature-button:hover {
+    background-color: var(--ivory);
+    color: var(--forest);
+}
+
+/* Responsive Nature Section */
+
+
+
+
+
+/* =========================================
+   RESERVATION CALL-TO-ACTION SECTION
+========================================= */
+
+.reservation-section {
+    background-color: var(--ivory);
+    color: var(--forest);
+    padding: 130px 25px;
+    text-align: center;
+}
+
+.reservation-content {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+/* Decorative Gold Line */
+
+.reservation-line {
+    display: block;
+    width: 60px;
+    height: 1px;
+    background-color: #a68b56;
+    margin: 0 auto 35px;
+}
+
+.reservation-content .eyebrow {
+    color: #8c754b;
+    margin-bottom: 25px;
+}
+
+/* Reservation Heading */
+
+.reservation-content h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(48px, 6vw, 90px);
+    font-weight: 400;
+    line-height: 1.05;
+    margin-bottom: 30px;
+}
+
+/* Reservation Description */
+
+.reservation-description {
+    max-width: 500px;
+    margin: 0 auto 40px;
+    font-size: 15px;
+    line-height: 1.9;
+    color: #68685f;
+}
+
+/* Reservation Button */
+
+.reservation-button {
+    display: inline-block;
+    background-color: var(--forest);
+    color: var(--ivory);
+    border: 1px solid var(--forest);
+    padding: 22px 40px;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+
+    transition: background-color 0.4s ease,
+                color 0.4s ease,
+                transform 0.4s ease;
+}
+
+.reservation-button:hover {
+    background-color: transparent;
+    color: var(--forest);
+    transform: translateY(-3px);
+}
+
+/* Responsive Reservation Section */
+
+
+/* =========================================
+   LUXURY WEBSITE FOOTER
+========================================= */
+
+.site-footer {
+    background-color: var(--forest);
+    color: var(--ivory);
+    padding: 90px 8% 30px;
+    text-align: left;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 0.8fr 0.8fr 1.4fr;
+    gap: 45px;
+    max-width: 1500px;
+    margin: 0 auto;
+    align-items: start;
+}
+
+/* Footer Branding */
+
+.footer-brand {
+    text-align: left;
+}
+
+.footer-brand .logo {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    color: var(--ivory);
+    margin-bottom: 25px;
+}
+
+.footer-brand .logo-name {
+    font-size: 34px;
+    letter-spacing: 6px;
+}
+
+.footer-brand .logo-subtitle {
+    font-size: 10px;
+    letter-spacing: 6px;
+}
+
+.footer-tagline {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 23px;
+    font-style: italic;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+
+.footer-description {
+    font-size: 13px;
+    line-height: 1.9;
+    color: #c8d0c8;
+    max-width: 280px;
+}
+
+/* Footer Navigation */
+
+.footer-links h3,
+.footer-newsletter h3 {
+    font-size: 11px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 2.5px;
+    color: #c6ae80;
+    margin-bottom: 28px;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 17px;
+}
+
+.footer-links a {
+    color: var(--ivory);
+    font-size: 13px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #c6ae80;
+}
+
+/* Newsletter */
+
+.footer-newsletter p {
+    font-size: 13px;
+    line-height: 1.8;
+    color: #c8d0c8;
+    margin-bottom: 20px;
+}
+
+.newsletter-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.newsletter-form input {
+    width: 100%;
+    padding: 16px;
+    background: transparent;
+    border: 1px solid #87998c;
+    color: var(--ivory);
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.newsletter-form input::placeholder {
+    color: #c8d0c8;
+}
+
+.newsletter-form input:focus {
+    outline: 1px solid #c6ae80;
+    border-color: #c6ae80;
+}
+
+.newsletter-form button {
+    padding: 16px;
+    background-color: #c6ae80;
+    color: var(--forest);
+    border: none;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: background-color 0.4s ease;
+}
+
+.newsletter-form button:hover {
+    background-color: var(--ivory);
+}
+
+#newsletter-message {
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+/* Copyright Section */
+
+.footer-bottom {
+    max-width: 1500px;
+    margin: 65px auto 0;
+    padding-top: 28px;
+    border-top: 1px solid rgba(198, 174, 128, 0.35);
+    text-align: center;
+}
+
+.footer-bottom p {
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: #c8d0c8;
+}
+
+/* Responsive Footer */
+
+
+
+
+/* Footer Typography Refinement */
+
+.footer-brand p.footer-description {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.9;
+    color: #c8d0c8;
+    max-width: 280px;
+    margin-top: 15px;
+}
+
+/* ========================================
+   RESPONSIVE HOMEPAGE - TABLET
+======================================== */
+
+
+
+
+/* ========================================
+   RESPONSIVE HOMEPAGE - MOBILE
+======================================== */
+
+
+
+/* ========================================
+   RESPONSIVE EXPERIENCE SECTIONS - TABLET
+======================================== */
+
+
+
+
+/* ========================================
+   RESPONSIVE EXPERIENCE SECTIONS - MOBILE
+======================================== */
+
+
+
+/* ========================================
+   MOBILE NAVIGATION
+======================================== */
+
+/* Hide Hamburger Button on Desktop */
+
+.menu-toggle {
+    display: none;
+}
+
+
+/* Mobile Navigation Layout */
+
+
+
+/* ========================================
+   ACCOMMODATIONS PAGE - HERO SECTION
+======================================== */
+
+.stay-hero {
+    min-height: 80vh;
+    background-image:
+        linear-gradient(
+            rgba(20, 32, 26, 0.40),
+            rgba(20, 32, 26, 0.65)
+        ),
+        url("../images/luxury-suite.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 100px 8%;
+    color: #f4f0e6;
+}
+
+.stay-hero-content {
+    max-width: 850px;
+}
+
+.stay-hero .eyebrow {
+    color: #c5ac7d;
+    letter-spacing: 4px;
+    margin-bottom: 30px;
+}
+
+.stay-hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(55px, 7vw, 110px);
+    font-weight: 400;
+    line-height: 1.05;
+    margin-bottom: 30px;
+}
+
+.stay-hero h1 em {
+    font-weight: 400;
+}
+
+.stay-hero-description {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    line-height: 1.9;
+    max-width: 550px;
+    margin: 0 auto 40px;
+}
+
+.stay-hero-button {
+    display: inline-block;
+    padding: 20px 35px;
+    border: 1px solid #f4f0e6;
+    color: #f4f0e6;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: all 0.4s ease;
+}
+
+.stay-hero-button:hover {
+    background-color: #f4f0e6;
+    color: #203b30;
+}
+
+/* Responsive Accommodations Hero */
+
+
+
+/* ========================================
+   ACCOMMODATIONS - INTRODUCTION SECTION
+======================================== */
+
+.stay-intro {
+    background-color: #f3f0e7;
+    text-align: center;
+    padding: 110px 8%;
+    color: #203b30;
+}
+
+.stay-intro-line {
+    display: block;
+    width: 1px;
+    height: 55px;
+    background-color: #bba477;
+    margin: 0 auto 35px;
+}
+
+.stay-intro .eyebrow {
+    color: #947b4d;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 30px;
+}
+
+.stay-intro h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(45px, 6vw, 85px);
+    font-weight: 400;
+    line-height: 1.05;
+    margin-bottom: 35px;
+}
+
+.stay-intro h2 em {
+    font-weight: 400;
+}
+
+.stay-intro-description {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    line-height: 2;
+    color: #68685e;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.stay-intro-divider {
+    display: block;
+    width: 70px;
+    height: 1px;
+    background-color: #bba477;
+    margin: 45px auto 0;
+}
+
+/* Responsive Introduction */
+
+
+
+/* ========================================
+   ACCOMMODATION SHOWCASE
+======================================== */
+
+.room-showcase {
+    background-color: #f3f0e7;
+    padding: 30px 8% 120px;
+}
+
+.room-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 8%;
+    max-width: 1400px;
+    margin: 0 auto 110px;
+}
+
+.room-row:last-child {
+    margin-bottom: 0;
+}
+
+/* Room Images */
+
+.room-image {
+    overflow: hidden;
+}
+
+.room-image img {
+    display: block;
+    width: 100%;
+    height: 520px;
+    object-fit: cover;
+    transition: transform 0.8s ease;
+}
+
+.room-image:hover img {
+    transform: scale(1.05);
+}
+
+/* Alternating Layout */
+
+.room-reverse .room-image {
+    order: 2;
+}
+
+.room-reverse .room-content {
+    order: 1;
+}
+
+/* Room Information */
+
+.room-content {
+    padding: 25px 0;
+}
+
+.room-label {
+    display: block;
+    color: #9c8455;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+    font-weight: 500;
+}
+
+.room-content h2 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: clamp(40px, 4.5vw, 68px);
+    font-weight: 400;
+    line-height: 1.1;
+    color: #203b30;
+    margin-bottom: 25px;
+}
+
+.room-content p {
+    color: #62685e;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+/* Room Amenities */
+
+.room-amenities {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    list-style: none;
+    padding: 25px 0;
+    margin: 25px 0;
+    border-top: 1px solid #d8d1c2;
+    border-bottom: 1px solid #d8d1c2;
+}
+
+.room-amenities li {
+    color: #203b30;
+    font-size: 13px;
+}
+
+.room-amenities li::before {
+    content: "◇";
+    color: #9c8455;
+    margin-right: 10px;
+}
+
+/* Room Price */
+
+.room-content .room-price {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 28px;
+    color: #203b30;
+    margin-bottom: 25px;
+}
+
+/* Reservation Button */
+
+.room-button {
+    display: inline-block;
+    padding: 17px 25px;
+    border: 1px solid #203b30;
+    color: #203b30;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    transition: all 0.4s ease;
+}
+
+.room-button:hover {
+    background-color: #203b30;
+    color: #f3f0e7;
+}
+
+/* Mobile Responsive Layout */
+
+
+
+/* ========================================
+   STAY - CLOSING RESERVATION SECTION
+======================================== */
+
+.stay-cta {
+    background-color: #203b30;
+    text-align: center;
+    padding: 100px 8% 110px;
+    border-bottom: 1px solid rgba(196, 173, 126, 0.25);
+}
+
+.stay-cta-line {
+    display: block;
+    width: 1px;
+    height: 55px;
+    background-color: #c4ad7e;
+    margin: 0 auto 35px;
+}
+
+.stay-cta-label {
+    color: #c4ad7e;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 30px;
+}
+
+.stay-cta h2 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: clamp(45px, 6vw, 85px);
+    font-weight: 400;
+    line-height: 1.1;
+    color: #f3f0e7;
+    margin-bottom: 25px;
+}
+
+.stay-cta-description {
+    color: #deded4;
+    font-size: 15px;
+    line-height: 1.9;
+    max-width: 500px;
+    margin: 0 auto 40px;
+}
+
+.stay-cta-button {
+    display: inline-block;
+    background-color: #c4ad7e;
+    border: 1px solid #c4ad7e;
+    color: #203b30;
+    padding: 20px 35px;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    transition: all 0.4s ease;
+}
+
+.stay-cta-button:hover {
+    background-color: transparent;
+    color: #c4ad7e;
+}
+
+/* Mobile Responsive */
+
+
+/* ========================================
+   EXPERIENCES PAGE - HERO SECTION
+======================================== */
+
+.experiences-hero {
+    min-height: 85vh;
+    background-image:
+        linear-gradient(
+            rgba(15, 30, 25, 0.35),
+            rgba(15, 30, 25, 0.55)
+        ),
+        url("../images/alpine-lake.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    color: #f3efe5;
+    padding: 150px 24px 80px;
+}
+
+/* Experiences Hero - Mobile */
+
+
+
+/* Experiences Hero Typography */
+
+.experiences-hero h1 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: clamp(52px, 7vw, 110px);
+    font-weight: 400;
+    line-height: 1.05;
+    letter-spacing: -2px;
+    margin: 25px 0 30px;
+}
+
+.experiences-hero h1 em {
+    font-weight: 400;
+    font-style: italic;
+}
+
+.experiences-hero-content {
+    max-width: 1000px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+
+/* ========================================
+   EXPERIENCES COLLECTION
+======================================== */
+
+.experiences-collection {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 40px 8% 130px;
+}
+
+.experience-card {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    align-items: center;
+    gap: 8%;
+    margin-bottom: 110px;
+}
+
+.experience-card:last-child {
+    margin-bottom: 0;
+}
+
+/* Alternating Layout */
+
+.experience-card:nth-child(even) {
+    grid-template-columns: 1fr 1.15fr;
+}
+
+.experience-card:nth-child(even) .experience-image {
+    order: 2;
+}
+
+/* Experience Images */
+
+.experience-image {
+    overflow: hidden;
+}
+
+.experience-image img {
+    display: block;
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+    transition: transform 0.8s ease;
+}
+
+.experience-image:hover img {
+    transform: scale(1.05);
+}
+
+/* Experience Content */
+
+.experience-content {
+    padding: 25px 0;
+}
+
+.experience-label {
+    display: block;
+    color: #a58b55;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+}
+
+.experience-content h2 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: clamp(42px, 4.5vw, 68px);
+    font-weight: 400;
+    line-height: 1.1;
+    color: #203b30;
+    margin-bottom: 25px;
+}
+
+.experience-content h2 em {
+    font-weight: 400;
+}
+
+.experience-content p {
+    font-size: 16px;
+    line-height: 1.9;
+    color: #62685e;
+    margin-bottom: 30px;
+}
+
+.experience-detail {
+    display: block;
+    padding-top: 25px;
+    border-top: 1px solid #d5cdbb;
+    color: #a58b55;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Experiences - Mobile Responsive */
+
+
+
+/* ========================================
+   DINING PAGE - HERO SECTION
+======================================== */
+
+.dining-hero {
+    min-height: 85vh;
+    background-image:
+        linear-gradient(
+            rgba(20, 25, 20, 0.40),
+            rgba(20, 25, 20, 0.60)
+        ),
+        url("../images/resort-dining.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    color: #f3efe5;
+    padding: 150px 8% 80px;
+}
+
+.dining-hero .stay-hero-content {
+    max-width: 1100px;
+    width: 100%;
+}
+
+.dining-hero .eyebrow {
+    color: #c4ad7e;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.dining-hero h1 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: clamp(48px, 6.5vw, 100px);
+    font-weight: 400;
+    line-height: 1.05;
+    margin-bottom: 30px;
+}
+
+.dining-hero h1 em {
+    font-weight: 400;
+    font-style: italic;
+}
+
+.dining-hero .hero-description {
+    max-width: 600px;
+    margin: 0 auto 35px;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* Dining Hero - Mobile Responsive */
+
+
+
+/* ========================================
+   DINING PAGE - SEASONAL MENU
+======================================== */
+
+.seasonal-menu {
+    background-color: #f3efe5;
+    padding: 20px 8% 90px;
+    text-align: center;
+    color: #263d32;
+}
+
+.seasonal-menu .section-line {
+    width: 1px;
+    height: 45px;
+    background-color: #b39b70;
+    margin: 0 auto 25px;
+}
+
+.seasonal-menu .eyebrow {
+    color: #94784c;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.seasonal-menu h2 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: clamp(42px, 5vw, 70px);
+    font-weight: 400;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.seasonal-menu h2 em {
+    font-weight: 400;
+}
+
+.menu-intro {
+    max-width: 600px;
+    margin: 0 auto 60px;
+    font-size: 14px;
+    line-height: 1.9;
+    color: #65645c;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 45px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.menu-category {
+    border-top: 1px solid #b39b70;
+    padding-top: 30px;
+}
+
+.menu-category h3 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 34px;
+    font-style: italic;
+    font-weight: 400;
+    color: #94784c;
+    margin-bottom: 30px;
+}
+
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 15px;
+    padding: 20px 0;
+    border-bottom: 1px solid #d9d0bf;
+    font-size: 13px;
+    line-height: 1.6;
+    text-align: left;
+}
+
+.menu-item span:last-child {
+    color: #94784c;
+    white-space: nowrap;
+}
+
+.menu-note {
+    max-width: 650px;
+    margin: 55px auto 0;
+    font-size: 12px;
+    font-style: italic;
+    line-height: 1.9;
+    color: #65645c;
+}
+
+/* Seasonal Menu - Mobile Responsive */
+
+
+
+/* ========================================
+   WELLNESS PAGE - HERO SECTION
+======================================== */
+
+.wellness-hero {
+    min-height: 85vh;
+
+    background-image:
+        linear-gradient(
+            rgba(20, 30, 25, 0.35),
+            rgba(20, 30, 25, 0.60)
+        ),
+        url("../images/wellness-spa.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    color: #f3efe5;
+    padding: 150px 8% 80px;
+}
+
+.wellness-hero .stay-hero-content {
+    max-width: 1100px;
+    width: 100%;
+}
+
+.wellness-hero .eyebrow {
+    color: #c4ad7e;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.wellness-hero h1 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: clamp(48px, 6.5vw, 100px);
+    font-weight: 400;
+    line-height: 1.05;
+    margin-bottom: 30px;
+}
+
+.wellness-hero h1 em {
+    font-weight: 400;
+    font-style: italic;
+}
+
+.wellness-hero .hero-description {
+    max-width: 600px;
+    margin: 0 auto 35px;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* Wellness Hero - Mobile Responsive */
+
+
+
+/* Wellness - Responsive Spa Image */
+
+
+
+/* ========================================
+   GALLERY PAGE - HERO SECTION
+======================================== */
+
+.gallery-hero {
+    min-height: 65vh;
+
+    background-image:
+        linear-gradient(
+            rgba(20, 30, 25, 0.40),
+            rgba(20, 30, 25, 0.60)
+        ),
+        url("../images/resort-exterior.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    color: #f3efe5;
+    padding: 150px 8% 70px;
+}
+
+.gallery-hero .stay-hero-content {
+    max-width: 1100px;
+    width: 100%;
+}
+
+.gallery-hero .eyebrow {
+    color: #c4ad7e;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.gallery-hero h1 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: clamp(45px, 6vw, 90px);
+    font-weight: 400;
+    line-height: 1.05;
+    margin-bottom: 25px;
+}
+
+.gallery-hero h1 em {
+    font-weight: 400;
+    font-style: italic;
+}
+
+.gallery-hero .hero-description {
+    max-width: 600px;
+    margin: 0 auto 30px;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* Gallery Hero - Mobile Responsive */
+
+
+
+/* ==============================
+   GALLERY PAGE
+================================= */
+
+.gallery-section {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px 6% 100px;
+}
+
+/* Gallery Filter Buttons */
+
+.gallery-filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.filter-btn {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid transparent;
+    padding: 12px 5px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #263d32;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    color: #a68b55;
+    border-bottom-color: #a68b55;
+}
+
+/* Gallery Photo Grid */
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.gallery-item {
+    position: relative;
+    margin: 0;
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.06);
+}
+
+/* Gallery Image Captions */
+
+.gallery-item figcaption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 45px 20px 20px;
+    background: linear-gradient(
+        transparent,
+        rgba(0, 0, 0, 0.65)
+    );
+    color: #ffffff;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 26px;
+}
+
+.gallery-item.hidden {
+    display: none;
+}
+
+/* Gallery Responsive Design */
+
+
+
+
+
+/* ==============================
+   GALLERY LIGHTBOX
+================================= */
+
+.gallery-item {
+    cursor: zoom-in;
+}
+
+.lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(15, 23, 19, 0.96);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+.lightbox[hidden] {
+    display: none;
+}
+
+.lightbox img {
+    max-width: 90%;
+    max-height: 75vh;
+    object-fit: contain;
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    background: transparent;
+    border: none;
+    color: #ffffff;
+    font-size: 45px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.lightbox-close:hover {
+    color: #a68b55;
+}
+
+#lightbox-caption {
+    color: #f3efe5;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+
+
+/* ==============================
+   CONTACT PAGE HERO
+================================= */
+
+.contact-hero {
+    min-height: 75vh;
+    background:
+        linear-gradient(
+            rgba(15, 25, 20, 0.45),
+            rgba(15, 25, 20, 0.55)
+        ),
+        url("../images/lakeside-view.jpg")
+        center center / cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 140px 6% 80px;
+    box-sizing: border-box;
+}
+
+
+
+/* Contact Hero Typography */
+
+.contact-hero .eyebrow {
+    color: #c5ad7a;
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.contact-hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(36px, 5vw, 80px);
+    font-weight: 400;
+    line-height: 1.15;
+    color: #f3efe5;
+    margin-bottom: 30px;
+}
+
+.contact-hero h1 em {
+    font-weight: 400;
+    color: #f3efe5;
+}
+
+.contact-hero .hero-description {
+    color: #f3efe5;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: 0 auto 35px;
+}
+
+/* ==============================
+   CONTACT PAGE
+================================= */
+
+.contact-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 6% 110px;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 90px;
+    align-items: start;
+}
+
+.contact-information h2,
+.contact-form-wrapper h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(38px, 4vw, 58px);
+    font-weight: 400;
+    color: #203a30;
+    line-height: 1.1;
+    margin: 20px 0 30px;
+}
+
+.contact-description {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #62685f;
+    margin-bottom: 35px;
+}
+
+.contact-detail {
+    padding: 22px 0;
+    border-bottom: 1px solid #d8d0bf;
+}
+
+.contact-detail h3 {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #a18a53;
+    margin-bottom: 10px;
+}
+
+.contact-detail p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #203a30;
+}
+
+/* Contact Form */
+
+.contact-form-wrapper {
+    background: #faf8f2;
+    padding: 45px;
+    border: 1px solid #ded8ca;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.contact-form .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-form label {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #203a30;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 16px;
+    border: 1px solid #d5cdbd;
+    background: transparent;
+    border-radius: 0;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    color: #203a30;
+    transition: border-color 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    outline: 2px solid #a18a53;
+    outline-offset: 2px;
+    border-color: #a18a53;
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 140px;
+}
+
+.contact-submit {
+    background: #203a30;
+    color: #f5f1e8;
+    border: 1px solid #203a30;
+    padding: 19px 25px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.contact-submit:hover {
+    background: #a18a53;
+    border-color: #a18a53;
+}
+
+#contact-feedback {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #203a30;
+}
+
+/* Responsive Contact Page */
+
+
+
+
+
+/* Contact Page Refinements */
+
+.stay-intro#contact {
+    padding-top: 70px;
+    padding-bottom: 45px;
+}
+
+#contact > p:not(.eyebrow) {
+    max-width: 760px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.9;
+}
+
+.contact-section {
+    padding-top: 0;
+}
+
+.contact-form select {
+    appearance: none;
+    -webkit-appearance: none;
+    min-height: 52px;
+    border-radius: 0;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23203a30' stroke-width='1.5'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 16px center;
+    padding-right: 40px;
+}
+
+/* Contact Link Hover Effect */
+
+.contact-detail a {
+    color: #203a30;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-detail a:hover,
+.contact-detail a:focus-visible {
+    color: #a88b50;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+
+/* Contact Form Confirmation Message */
+
+#contact-feedback:empty {
+    display: none;
+}
+
+#contact-feedback {
+    margin-top: 24px;
+    padding: 20px;
+    background-color: #e8ede5;
+    border-left: 3px solid #b49a60;
+    color: #1e3930;
+    font-size: 14px;
+    line-height: 1.8;
+    text-align: center;
+}
+
+/* ==============================
+   RESERVATIONS HERO
+============================== */
+
+.reservations-hero {
+    min-height: 80vh;
+    background:
+        linear-gradient(
+            rgba(15, 30, 25, 0.45),
+            rgba(15, 30, 25, 0.55)
+        ),
+        url("../images/resort-exterior.jpg")
+        center center / cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 150px 24px 80px;
+    color: #f3efe5;
+}
+
+.reservations-hero .stay-hero-content {
+    width: 100%;
+    max-width: 1200px;
+}
+
+.reservations-hero h1 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(42px, 5.5vw, 90px);
+    font-weight: 400;
+    line-height: 1.1;
+    color: #f3efe5;
+    margin: 30px 0;
+}
+
+.reservations-hero .eyebrow {
+    color: #c4ab72;
+}
+
+.reservations-hero .hero-description {
+    color: #f3efe5;
+    max-width: 650px;
+    margin: 30px auto 40px;
+    line-height: 1.8;
+}
+
+/* Reservations Hero - Mobile */
+
+
+
+/* ==============================
+   RESERVATION FORM
+============================== */
+
+#reservations {
+    padding-top: 80px;
+    padding-bottom: 50px;
+}
+
+#reservations > p:last-child {
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.reservation-section {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 20px 40px 100px;
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 60px;
+    align-items: start;
+}
+
+.reservation-form {
+    min-width: 0;
+}
+
+.reservation-form h2,
+.reservation-summary h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(40px, 4vw, 64px);
+    font-weight: 400;
+    color: #203b30;
+    line-height: 1.1;
+    margin: 20px 0 35px;
+}
+
+.reservation-heading {
+    font-family: "Montserrat", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #a28a54;
+    border-bottom: 1px solid #d8d1bf;
+    padding-bottom: 15px;
+    margin: 35px 0 25px;
+}
+
+.reservation-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.reservation-form .form-group {
+    min-width: 0;
+    margin-bottom: 24px;
+}
+
+.reservation-form label {
+    display: block;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #203b30;
+    margin-bottom: 12px;
+}
+
+.reservation-form input,
+.reservation-form select,
+.reservation-form textarea {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 16px;
+    border: 1px solid #d8d1bf;
+    border-radius: 0;
+    background: #faf8f2;
+    color: #203b30;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    transition: border-color 0.3s ease;
+}
+
+.reservation-form input:focus,
+.reservation-form select:focus,
+.reservation-form textarea:focus {
+    outline: 1px solid #a28a54;
+    border-color: #a28a54;
+}
+
+.reservation-form textarea {
+    resize: vertical;
+}
+
+.reservation-submit {
+    width: 100%;
+    padding: 22px;
+    border: none;
+    background: #203b30;
+    color: #f3efe5;
+    font-family: "Montserrat", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.reservation-submit:hover {
+    background: #a28a54;
+}
+
+/* Reservation Summary */
+
+.reservation-summary {
+    background: #faf8f2;
+    border: 1px solid #d8d1bf;
+    position: sticky;
+    top: 30px;
+    align-self: start;
+    min-width: 0;
+    height: fit-content;
+}
+
+.reservation-summary img {
+    display: block;
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.reservation-summary-content {
+    padding: 35px;
+}
+
+.summary-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 20px 0;
+    border-bottom: 1px solid #d8d1bf;
+    font-size: 13px;
+    color: #203b30;
+}
+
+.summary-item strong {
+    font-weight: 500;
+    text-align: right;
+}
+
+.summary-total {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.summary-total span {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #a28a54;
+}
+
+.summary-total strong {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 48px;
+    font-weight: 500;
+    color: #203b30;
+}
+
+.reservation-note {
+    font-size: 12px;
+    line-height: 1.8;
+    color: #77786e;
+    margin-top: 20px;
+}
+
+#reservation-feedback:not(:empty) {
+    background: #e5ebe2;
+    border-left: 3px solid #a28a54;
+    padding: 22px;
+    margin-top: 25px;
+    text-align: center;
+    line-height: 1.8;
+    color: #203b30;
+}
+
+/* Responsive Reservation Layout */
+
+
+
+
+
+/* Reservation Form Refinements */
+
+#reservation-form label {
+    display: block;
+    text-align: left;
+    margin-bottom: 12px;
+}
+
+#reservation-form select {
+    width: 100%;
+    min-height: 54px;
+    padding: 15px 18px;
+    border: 1px solid #d8d2bf;
+    border-radius: 0;
+    background-color: #f8f7f2;
+    color: #203c32;
+    font-family: inherit;
+    font-size: 15px;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+#reservation-form input[type="date"] {
+    color: #203c32;
+    min-height: 54px;
+}
+
+#reservation-form select:focus,
+#reservation-form input:focus,
+#reservation-form textarea:focus {
+    outline: none;
+    border-color: #a58b50;
+}
+
+/* Reservation Dropdown Styling */
+
+.reservation-form select {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 100%;
+    min-height: 52px;
+    padding: 15px 40px 15px 16px;
+    border: 1px solid #d8d1bf;
+    border-radius: 0;
+    background-color: #faf8f2;
+    color: #203b30;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23203b30' stroke-width='1.5'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 16px center;
+}
+
+.reservation-form select:hover {
+    border-color: #a89055;
+}
+
+.reservation-form select:focus {
+    outline: none;
+    border-color: #a89055;
+}
+
+/* Reservation Confirmation Message */
+
+#reservation-feedback:empty {
+    display: none;
+}
+
+#reservation-feedback {
+    margin-top: 25px;
+    padding: 25px;
+    background-color: #e7ece5;
+    border-left: 3px solid #b49a58;
+    color: #203b30;
+    font-size: 14px;
+    line-height: 1.8;
+    text-align: center;
+    animation: reservationFadeIn 0.6s ease;
+}
+
+@keyframes reservationFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* ========================================
+   RETREAT MULTIMEDIA SECTION
+======================================== */
+
+.retreat-media-section {
+    background-color: var(--ivory);
+    padding: clamp(65px, 8vw, 120px) 7%;
+    text-align: center;
+    color: var(--forest);
+}
+
+.retreat-media-heading {
+    max-width: 750px;
+    margin: 0 auto 50px;
+}
+
+.retreat-media-line {
+    display: block;
+    width: 1px;
+    height: 50px;
+    background-color: var(--gold);
+    margin: 0 auto 30px;
+}
+
+.retreat-media-heading .eyebrow {
+    color: #80683F;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.retreat-media-heading h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(38px, 5vw, 76px);
+    font-weight: 400;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.retreat-media-description {
+    max-width: 550px;
+    margin: 0 auto;
+    font-size: 14px;
+    line-height: 2;
+    color: #66645C;
+}
+
+/* Cinematic Video Player */
+
+.retreat-video {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.retreat-video video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    background-color: var(--forest);
+    box-shadow: 0 15px 40px rgba(36, 60, 50, 0.12);
+}
+
+.retreat-video figcaption {
+    margin-top: 20px;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #80683F;
+    text-transform: uppercase;
+}
+/* ========================================
+   WELLNESS AUDIO SECTION
+======================================== */
+
+.retreat-audio-section {
+    background-color: var(--forest);
+    color: var(--ivory);
+    padding: clamp(70px, 9vw, 130px) 7%;
+    text-align: center;
+}
+
+.retreat-audio-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.retreat-audio-label {
+    color: #C5AD80;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.retreat-audio-content h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(38px, 5vw, 76px);
+    font-weight: 400;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.retreat-audio-description {
+    max-width: 550px;
+    margin: 0 auto 45px;
+    font-size: 14px;
+    line-height: 2;
+    color: #E0DDD4;
+}
+
+/* Nature Audio Player */
+
+.retreat-audio-player {
+    max-width: 520px;
+    margin: 0 auto;
+    padding: clamp(25px, 5vw, 45px);
+    border: 1px solid rgba(197, 173, 128, 0.5);
+    background-color: rgba(255, 255, 255, 0.04);
+}
+
+.retreat-audio-title {
+    font-family: var(--heading-font);
+    font-size: 32px;
+    font-weight: 400;
+    margin-bottom: 8px;
+}
+
+.retreat-audio-duration {
+    color: #C5AD80;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.retreat-audio-player audio {
+    display: block;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.retreat-audio-note {
+    margin-top: 25px;
+    font-size: 12px;
+    font-style: italic;
+    color: #D0C8B8;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN — SCREEN SIZE RANGES
+   Original responsive rule order retained within each range.
+======================================== */
+
+@media screen and (width <= 1024px) and (width > 900px) {
+
+    /* Original responsive rules: line 998 */
+    .footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 50px;
+    }
+
+    /* Original responsive rules: line 1036 */
+    .hero h1 {
+        font-size: 72px;
+    }
+
+    .hero-content {
+        width: 90%;
+        max-width: 800px;
+    }
+
+    .welcome-section {
+        padding: 100px 7%;
+    }
+
+    .welcome-content h2 {
+        font-size: 58px;
+    }
+
+    .editorial-grid {
+        gap: 40px;
+    }
+
+    .editorial-content h2 {
+        font-size: 48px;
+    }
+
+    /* Original responsive rules: line 1132 */
+    .signature-section {
+        padding: 100px 7%;
+    }
+
+    .signature-heading h2 {
+        font-size: 58px;
+    }
+
+    .signature-grid {
+        gap: 25px;
+    }
+
+    .signature-card h3 {
+        font-size: 32px;
+    }
+
+    .nature-content h2 {
+        font-size: 64px;
+    }
+
+    .reservation-content h2 {
+        font-size: 64px;
+    }
+
+    /* Original responsive rules: line 1274 */
+    .site-header {
+        position: relative;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        padding: 20px 6%;
+        background-color: #213c32;
+        z-index: 1000;
+    }
+
+    .site-header .logo {
+        color: #f3f0e7;
+    }
+
+    /* Hamburger Button */
+
+    .menu-toggle {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 6px;
+        width: 44px;
+        height: 44px;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+    }
+
+    .menu-toggle span {
+        display: block;
+        width: 27px;
+        height: 2px;
+        background-color: #c5ad80;
+        transition: transform 0.4s ease,
+                    opacity 0.4s ease;
+    }
+
+    /* Dropdown Navigation */
+
+    .site-header .navigation {
+        display: none;
+        position: static;
+        width: 100%;
+        background-color: #213c32;
+        padding: 25px 0;
+    }
+
+    .site-header .navigation.active {
+        display: block;
+    }
+
+    .navigation ul {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        padding: 0;
+        margin: 0;
+    }
+
+    .navigation a {
+        color: #f3f0e7;
+        font-size: 13px;
+        letter-spacing: 2px;
+    }
+
+    /* Reservation Button */
+
+    .site-header .reserve-button {
+        display: none;
+    }
+
+    .site-header .navigation.active + .reserve-button {
+        display: block;
+        width: 100%;
+        text-align: center;
+        margin: 10px 0 15px;
+        padding: 16px 20px;
+        background-color: #c5ad80;
+        color: #213c32;
+    }
+
+    /* Hamburger Animation */
+
+    .menu-toggle.active span:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+
+    .menu-toggle.active span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu-toggle.active span:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+}
+
+@media screen and (width <= 900px) and (width > 768px) {
+
+    /* Original responsive rules: line 573 */
+    .signature-section {
+        padding: 90px 6%;
+    }
+
+    .signature-grid {
+        gap: 25px;
+    }
+
+    .signature-card:nth-child(2) {
+        margin-top: 40px;
+    }
+
+    /* Original responsive rules: line 705 */
+    .nature-section {
+        background-attachment: scroll;
+        min-height: 75vh;
+    }
+
+    /* Original responsive rules: line 998 */
+    .footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 50px;
+    }
+
+    /* Original responsive rules: line 1036 */
+    .hero h1 {
+        font-size: 72px;
+    }
+
+    .hero-content {
+        width: 90%;
+        max-width: 800px;
+    }
+
+    .welcome-section {
+        padding: 100px 7%;
+    }
+
+    .welcome-content h2 {
+        font-size: 58px;
+    }
+
+    .editorial-grid {
+        gap: 40px;
+    }
+
+    .editorial-content h2 {
+        font-size: 48px;
+    }
+
+    /* Original responsive rules: line 1132 */
+    .signature-section {
+        padding: 100px 7%;
+    }
+
+    .signature-heading h2 {
+        font-size: 58px;
+    }
+
+    .signature-grid {
+        gap: 25px;
+    }
+
+    .signature-card h3 {
+        font-size: 32px;
+    }
+
+    .nature-content h2 {
+        font-size: 64px;
+    }
+
+    .reservation-content h2 {
+        font-size: 64px;
+    }
+
+    /* Original responsive rules: line 1274 */
+    .site-header {
+        position: relative;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        padding: 20px 6%;
+        background-color: #213c32;
+        z-index: 1000;
+    }
+
+    .site-header .logo {
+        color: #f3f0e7;
+    }
+
+    /* Hamburger Button */
+
+    .menu-toggle {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 6px;
+        width: 44px;
+        height: 44px;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+    }
+
+    .menu-toggle span {
+        display: block;
+        width: 27px;
+        height: 2px;
+        background-color: #c5ad80;
+        transition: transform 0.4s ease,
+                    opacity 0.4s ease;
+    }
+
+    /* Dropdown Navigation */
+
+    .site-header .navigation {
+        display: none;
+        position: static;
+        width: 100%;
+        background-color: #213c32;
+        padding: 25px 0;
+    }
+
+    .site-header .navigation.active {
+        display: block;
+    }
+
+    .navigation ul {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        padding: 0;
+        margin: 0;
+    }
+
+    .navigation a {
+        color: #f3f0e7;
+        font-size: 13px;
+        letter-spacing: 2px;
+    }
+
+    /* Reservation Button */
+
+    .site-header .reserve-button {
+        display: none;
+    }
+
+    .site-header .navigation.active + .reserve-button {
+        display: block;
+        width: 100%;
+        text-align: center;
+        margin: 10px 0 15px;
+        padding: 16px 20px;
+        background-color: #c5ad80;
+        color: #213c32;
+    }
+
+    /* Hamburger Animation */
+
+    .menu-toggle.active span:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+
+    .menu-toggle.active span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu-toggle.active span:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+
+    /* Original responsive rules: line 2204 */
+    .menu-grid {
+        grid-template-columns: 1fr;
+        max-width: 550px;
+        gap: 40px;
+    }
+
+    .seasonal-menu {
+        padding: 75px 7%;
+    }
+
+    .menu-category h3 {
+        font-size: 30px;
+    }
+
+    /* Original responsive rules: line 2305 */
+    .experience-image img[src="images/spa-treatment.jpg"] {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+
+    .experience-image:has(img[src="images/spa-treatment.jpg"]) {
+        height: auto;
+        aspect-ratio: auto;
+    }
+
+    /* Original responsive rules: line 2492 */
+    .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .gallery-filters {
+        gap: 15px;
+    }
+
+    /* Original responsive rules: line 2785 */
+    .contact-section {
+        grid-template-columns: 1fr;
+        gap: 45px;
+        padding: 20px 6% 70px;
+    }
+
+    .contact-form-wrapper {
+        padding: 30px;
+    }
+
+    /* Original responsive rules: line 3132 */
+    .reservation-section {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 20px 30px 70px;
+    }
+
+    .reservation-summary {
+        position: static;
+    }
+}
+
+@media screen and (width <= 768px) and (width > 650px) {
+
+    /* Original responsive rules: line 573 */
+    .signature-section {
+        padding: 90px 6%;
+    }
+
+    .signature-grid {
+        gap: 25px;
+    }
+
+    .signature-card:nth-child(2) {
+        margin-top: 40px;
+    }
+
+    /* Original responsive rules: line 705 */
+    .nature-section {
+        background-attachment: scroll;
+        min-height: 75vh;
+    }
+
+    /* Original responsive rules: line 998 */
+    .footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 50px;
+    }
+
+    /* Original responsive rules: line 1036 */
+    .hero h1 {
+        font-size: 72px;
+    }
+
+    .hero-content {
+        width: 90%;
+        max-width: 800px;
+    }
+
+    .welcome-section {
+        padding: 100px 7%;
+    }
+
+    .welcome-content h2 {
+        font-size: 58px;
+    }
+
+    .editorial-grid {
+        gap: 40px;
+    }
+
+    .editorial-content h2 {
+        font-size: 48px;
+    }
+
+    /* Original responsive rules: line 1069 */
+    .hero h1 {
+        font-size: clamp(36px, 9vw, 52px);
+        line-height: 1.15;
+    }
+
+    .hero-content {
+        width: 90%;
+        padding: 0 15px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .hero-button {
+        padding: 16px 24px;
+        font-size: 10px;
+    }
+
+    .welcome-section {
+        padding: 80px 7%;
+    }
+
+    .welcome-content h2 {
+        font-size: 42px;
+    }
+
+    .welcome-content p {
+        font-size: 14px;
+        line-height: 1.9;
+    }
+
+    .editorial-section {
+        padding: 70px 7%;
+    }
+
+    .editorial-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .editorial-content h2 {
+        font-size: 42px;
+    }
+
+    .editorial-small-image {
+        width: 100%;
+        margin: 30px 0 0;
+    }
+
+    .editorial-description {
+        font-size: 14px;
+        line-height: 1.9;
+    }
+
+    /* Original responsive rules: line 1132 */
+    .signature-section {
+        padding: 100px 7%;
+    }
+
+    .signature-heading h2 {
+        font-size: 58px;
+    }
+
+    .signature-grid {
+        gap: 25px;
+    }
+
+    .signature-card h3 {
+        font-size: 32px;
+    }
+
+    .nature-content h2 {
+        font-size: 64px;
+    }
+
+    .reservation-content h2 {
+        font-size: 64px;
+    }
+
+    /* Original responsive rules: line 1164 */
+    .signature-section {
+        padding: 80px 7%;
+    }
+
+    .signature-heading h2 {
+        font-size: 42px;
+        line-height: 1.15;
+    }
+
+    .signature-description {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .signature-grid {
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+
+    .signature-card,
+    .signature-card:nth-child(2) {
+        margin-top: 0;
+        transform: none;
+    }
+
+    .signature-image img {
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        object-fit: cover;
+    }
+
+    .signature-card h3 {
+        font-size: 36px;
+    }
+
+    .signature-card p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    /* Immersive Nature Section */
+
+    .nature-section {
+        min-height: 600px;
+        height: auto;
+        padding: 80px 7%;
+        background-attachment: scroll;
+        background-position: center;
+    }
+
+    .nature-content {
+        width: 100%;
+    }
+
+    .nature-content h2 {
+        font-size: clamp(36px, 8vw, 48px);
+        line-height: 1.15;
+    }
+
+    .nature-description {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .nature-button {
+        padding: 16px 22px;
+        font-size: 10px;
+    }
+
+    /* Reservation Section */
+
+    
+
+    .reservation-content {
+        width: 100%;
+    }
+
+    .reservation-content h2 {
+        font-size: 46px;
+        line-height: 1.15;
+    }
+
+    .reservation-description {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .reservation-button {
+        padding: 18px 28px;
+        font-size: 10px;
+    }
+
+    /* Original responsive rules: line 1274 */
+    .site-header {
+        position: relative;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        padding: 20px 6%;
+        background-color: #213c32;
+        z-index: 1000;
+    }
+
+    .site-header .logo {
+        color: #f3f0e7;
+    }
+
+    /* Hamburger Button */
+
+    .menu-toggle {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 6px;
+        width: 44px;
+        height: 44px;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+    }
+
+    .menu-toggle span {
+        display: block;
+        width: 27px;
+        height: 2px;
+        background-color: #c5ad80;
+        transition: transform 0.4s ease,
+                    opacity 0.4s ease;
+    }
+
+    /* Dropdown Navigation */
+
+    .site-header .navigation {
+        display: none;
+        position: static;
+        width: 100%;
+        background-color: #213c32;
+        padding: 25px 0;
+    }
+
+    .site-header .navigation.active {
+        display: block;
+    }
+
+    .navigation ul {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        padding: 0;
+        margin: 0;
+    }
+
+    .navigation a {
+        color: #f3f0e7;
+        font-size: 13px;
+        letter-spacing: 2px;
+    }
+
+    /* Reservation Button */
+
+    .site-header .reserve-button {
+        display: none;
+    }
+
+    .site-header .navigation.active + .reserve-button {
+        display: block;
+        width: 100%;
+        text-align: center;
+        margin: 10px 0 15px;
+        padding: 16px 20px;
+        background-color: #c5ad80;
+        color: #213c32;
+    }
+
+    /* Hamburger Animation */
+
+    .menu-toggle.active span:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+
+    .menu-toggle.active span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu-toggle.active span:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+
+    /* Original responsive rules: line 1690 */
+    .room-showcase {
+        padding: 20px 7% 70px;
+    }
+
+    .room-row {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        margin-bottom: 65px;
+    }
+
+    .room-image img {
+        height: 320px;
+    }
+
+    .room-reverse .room-image {
+        order: 0;
+    }
+
+    .room-reverse .room-content {
+        order: 0;
+    }
+
+    .room-content {
+        padding: 10px 0;
+    }
+
+    .room-content h2 {
+        font-size: 42px;
+    }
+
+    .room-amenities {
+        gap: 15px;
+    }
+
+    .room-amenities li {
+        font-size: 12px;
+    }
+
+    /* Original responsive rules: line 1795 */
+    .stay-cta {
+        padding: 65px 7% 75px;
+    }
+
+    .stay-cta h2 {
+        font-size: 46px;
+    }
+
+    .stay-cta-description {
+        font-size: 14px;
+    }
+
+    .stay-cta-line {
+        height: 40px;
+    }
+
+    .stay-cta-button {
+        padding: 18px 25px;
+    }
+
+    /* Original responsive rules: line 1845 */
+    .experiences-hero {
+        min-height: 90vh;
+        padding: 120px 24px 60px;
+    }
+
+    .experiences-hero h1 {
+        font-size: clamp(42px, 10vw, 65px);
+    }
+
+    .experiences-hero .hero-description {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    /* Original responsive rules: line 1884 */
+    .experiences-hero h1 {
+        font-size: clamp(42px, 10vw, 65px);
+        letter-spacing: -1px;
+    }
+
+    /* Original responsive rules: line 1990 */
+    .experiences-collection {
+        padding: 20px 7% 80px;
+    }
+
+    .experience-card,
+    .experience-card:nth-child(even) {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        margin-bottom: 65px;
+    }
+
+    .experience-card:nth-child(even) .experience-image {
+        order: 0;
+    }
+
+    .experience-image img {
+        height: 320px;
+    }
+
+    .experience-content {
+        padding: 5px 0;
+    }
+
+    .experience-content h2 {
+        font-size: 42px;
+    }
+
+    .experience-content p {
+        font-size: 15px;
+    }
+
+    .experience-label {
+        margin-bottom: 18px;
+    }
+
+    /* Original responsive rules: line 2088 */
+    .dining-hero {
+        min-height: 85vh;
+        padding: 120px 7% 60px;
+    }
+
+    .dining-hero h1 {
+        font-size: clamp(40px, 10vw, 60px);
+    }
+
+    .dining-hero .hero-description {
+        font-size: 13px;
+    }
+
+    .dining-hero .eyebrow {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    /* Original responsive rules: line 2204 */
+    .menu-grid {
+        grid-template-columns: 1fr;
+        max-width: 550px;
+        gap: 40px;
+    }
+
+    .seasonal-menu {
+        padding: 75px 7%;
+    }
+
+    .menu-category h3 {
+        font-size: 30px;
+    }
+
+    /* Original responsive rules: line 2282 */
+    .wellness-hero {
+        min-height: 85vh;
+        padding: 120px 7% 60px;
+    }
+
+    .wellness-hero h1 {
+        font-size: clamp(40px, 10vw, 60px);
+    }
+
+    .wellness-hero .hero-description {
+        font-size: 13px;
+    }
+
+    .wellness-hero .eyebrow {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    /* Original responsive rules: line 2305 */
+    .experience-image img[src="images/spa-treatment.jpg"] {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+
+    .experience-image:has(img[src="images/spa-treatment.jpg"]) {
+        height: auto;
+        aspect-ratio: auto;
+    }
+
+    /* Original responsive rules: line 2380 */
+    .gallery-hero {
+        min-height: 65vh;
+        padding: 120px 7% 60px;
+    }
+
+    .gallery-hero h1 {
+        font-size: clamp(38px, 9vw, 60px);
+    }
+
+    .gallery-hero .hero-description {
+        font-size: 13px;
+    }
+
+    .gallery-hero .eyebrow {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    /* Original responsive rules: line 2492 */
+    .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .gallery-filters {
+        gap: 15px;
+    }
+
+    /* Original responsive rules: line 2613 */
+    .contact-hero {
+        min-height: 70vh;
+        padding: 120px 6% 60px;
+    }
+
+    /* Original responsive rules: line 2785 */
+    .contact-section {
+        grid-template-columns: 1fr;
+        gap: 45px;
+        padding: 20px 6% 70px;
+    }
+
+    .contact-form-wrapper {
+        padding: 30px;
+    }
+
+    /* Original responsive rules: line 2919 */
+    .reservations-hero {
+        min-height: 75vh;
+        padding: 120px 20px 60px;
+    }
+
+    .reservations-hero h1 {
+        font-size: clamp(36px, 7vw, 54px);
+    }
+
+    .reservations-hero .hero-description {
+        font-size: 14px;
+    }
+
+    /* Original responsive rules: line 3132 */
+    .reservation-section {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 20px 30px 70px;
+    }
+
+    .reservation-summary {
+        position: static;
+    }
+}
+
+@media screen and (width <= 650px) and (width > 600px) {
+
+    /* Original responsive rules: line 573 */
+    .signature-section {
+        padding: 90px 6%;
+    }
+
+    .signature-grid {
+        gap: 25px;
+    }
+
+    .signature-card:nth-child(2) {
+        margin-top: 40px;
+    }
+
+    /* Original responsive rules: line 589 */
+    .signature-section {
+        padding: 70px 7%;
+    }
+
+    .signature-heading {
+        margin-bottom: 45px;
+    }
+
+    .signature-grid {
+        grid-template-columns: 1fr;
+        gap: 55px;
+    }
+
+    .signature-card:nth-child(2) {
+        margin-top: 0;
+    }
+
+    .signature-image img {
+        aspect-ratio: 4 / 3;
+    }
+
+    /* Original responsive rules: line 705 */
+    .nature-section {
+        background-attachment: scroll;
+        min-height: 75vh;
+    }
+
+    /* Original responsive rules: line 712 */
+    .nature-section {
+        min-height: 70vh;
+        padding: 80px 25px;
+    }
+
+    .nature-content h2 {
+        font-size: clamp(40px, 9vw, 55px);
+    }
+
+    .nature-description {
+        font-size: 13px;
+    }
+
+    .nature-line {
+        height: 35px;
+    }
+
+    .nature-button {
+        padding: 17px 22px;
+        font-size: 10px;
+    }
+
+    /* Original responsive rules: line 813 */
+    
+
+    .reservation-content h2 {
+        font-size: clamp(42px, 10vw, 60px);
+    }
+
+    .reservation-description {
+        font-size: 13px;
+    }
+
+    .reservation-button {
+        padding: 18px 28px;
+        font-size: 10px;
+    }
+
+    /* Original responsive rules: line 998 */
+    .footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 50px;
+    }
+
+    /* Original responsive rules: line 1036 */
+    .hero h1 {
+        font-size: 72px;
+    }
+
+    .hero-content {
+        width: 90%;
+        max-width: 800px;
+    }
+
+    .welcome-section {
+        padding: 100px 7%;
+    }
+
+    .welcome-content h2 {
+        font-size: 58px;
+    }
+
+    .editorial-grid {
+        gap: 40px;
+    }
+
+    .editorial-content h2 {
+        font-size: 48px;
+    }
+
+    /* Original responsive rules: line 1069 */
+    .hero h1 {
+        font-size: clamp(36px, 9vw, 52px);
+        line-height: 1.15;
+    }
+
+    .hero-content {
+        width: 90%;
+        padding: 0 15px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .hero-button {
+        padding: 16px 24px;
+        font-size: 10px;
+    }
+
+    .welcome-section {
+        padding: 80px 7%;
+    }
+
+    .welcome-content h2 {
+        font-size: 42px;
+    }
+
+    .welcome-content p {
+        font-size: 14px;
+        line-height: 1.9;
+    }
+
+    .editorial-section {
+        padding: 70px 7%;
+    }
+
+    .editorial-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .editorial-content h2 {
+        font-size: 42px;
+    }
+
+    .editorial-small-image {
+        width: 100%;
+        margin: 30px 0 0;
+    }
+
+    .editorial-description {
+        font-size: 14px;
+        line-height: 1.9;
+    }
+
+    /* Original responsive rules: line 1132 */
+    .signature-section {
+        padding: 100px 7%;
+    }
+
+    .signature-heading h2 {
+        font-size: 58px;
+    }
+
+    .signature-grid {
+        gap: 25px;
+    }
+
+    .signature-card h3 {
+        font-size: 32px;
+    }
+
+    .nature-content h2 {
+        font-size: 64px;
+    }
+
+    .reservation-content h2 {
+        font-size: 64px;
+    }
+
+    /* Original responsive rules: line 1164 */
+    .signature-section {
+        padding: 80px 7%;
+    }
+
+    .signature-heading h2 {
+        font-size: 42px;
+        line-height: 1.15;
+    }
+
+    .signature-description {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .signature-grid {
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+
+    .signature-card,
+    .signature-card:nth-child(2) {
+        margin-top: 0;
+        transform: none;
+    }
+
+    .signature-image img {
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        object-fit: cover;
+    }
+
+    .signature-card h3 {
+        font-size: 36px;
+    }
+
+    .signature-card p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    /* Immersive Nature Section */
+
+    .nature-section {
+        min-height: 600px;
+        height: auto;
+        padding: 80px 7%;
+        background-attachment: scroll;
+        background-position: center;
+    }
+
+    .nature-content {
+        width: 100%;
+    }
+
+    .nature-content h2 {
+        font-size: clamp(36px, 8vw, 48px);
+        line-height: 1.15;
+    }
+
+    .nature-description {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .nature-button {
+        padding: 16px 22px;
+        font-size: 10px;
+    }
+
+    /* Reservation Section */
+
+    
+
+    .reservation-content {
+        width: 100%;
+    }
+
+    .reservation-content h2 {
+        font-size: 46px;
+        line-height: 1.15;
+    }
+
+    .reservation-description {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .reservation-button {
+        padding: 18px 28px;
+        font-size: 10px;
+    }
+
+    /* Original responsive rules: line 1274 */
+    .site-header {
+        position: relative;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        padding: 20px 6%;
+        background-color: #213c32;
+        z-index: 1000;
+    }
+
+    .site-header .logo {
+        color: #f3f0e7;
+    }
+
+    /* Hamburger Button */
+
+    .menu-toggle {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 6px;
+        width: 44px;
+        height: 44px;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+    }
+
+    .menu-toggle span {
+        display: block;
+        width: 27px;
+        height: 2px;
+        background-color: #c5ad80;
+        transition: transform 0.4s ease,
+                    opacity 0.4s ease;
+    }
+
+    /* Dropdown Navigation */
+
+    .site-header .navigation {
+        display: none;
+        position: static;
+        width: 100%;
+        background-color: #213c32;
+        padding: 25px 0;
+    }
+
+    .site-header .navigation.active {
+        display: block;
+    }
+
+    .navigation ul {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        padding: 0;
+        margin: 0;
+    }
+
+    .navigation a {
+        color: #f3f0e7;
+        font-size: 13px;
+        letter-spacing: 2px;
+    }
+
+    /* Reservation Button */
+
+    .site-header .reserve-button {
+        display: none;
+    }
+
+    .site-header .navigation.active + .reserve-button {
+        display: block;
+        width: 100%;
+        text-align: center;
+        margin: 10px 0 15px;
+        padding: 16px 20px;
+        background-color: #c5ad80;
+        color: #213c32;
+    }
+
+    /* Hamburger Animation */
+
+    .menu-toggle.active span:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+
+    .menu-toggle.active span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu-toggle.active span:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+
+    /* Original responsive rules: line 1690 */
+    .room-showcase {
+        padding: 20px 7% 70px;
+    }
+
+    .room-row {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        margin-bottom: 65px;
+    }
+
+    .room-image img {
+        height: 320px;
+    }
+
+    .room-reverse .room-image {
+        order: 0;
+    }
+
+    .room-reverse .room-content {
+        order: 0;
+    }
+
+    .room-content {
+        padding: 10px 0;
+    }
+
+    .room-content h2 {
+        font-size: 42px;
+    }
+
+    .room-amenities {
+        gap: 15px;
+    }
+
+    .room-amenities li {
+        font-size: 12px;
+    }
+
+    /* Original responsive rules: line 1795 */
+    .stay-cta {
+        padding: 65px 7% 75px;
+    }
+
+    .stay-cta h2 {
+        font-size: 46px;
+    }
+
+    .stay-cta-description {
+        font-size: 14px;
+    }
+
+    .stay-cta-line {
+        height: 40px;
+    }
+
+    .stay-cta-button {
+        padding: 18px 25px;
+    }
+
+    /* Original responsive rules: line 1845 */
+    .experiences-hero {
+        min-height: 90vh;
+        padding: 120px 24px 60px;
+    }
+
+    .experiences-hero h1 {
+        font-size: clamp(42px, 10vw, 65px);
+    }
+
+    .experiences-hero .hero-description {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    /* Original responsive rules: line 1884 */
+    .experiences-hero h1 {
+        font-size: clamp(42px, 10vw, 65px);
+        letter-spacing: -1px;
+    }
+
+    /* Original responsive rules: line 1990 */
+    .experiences-collection {
+        padding: 20px 7% 80px;
+    }
+
+    .experience-card,
+    .experience-card:nth-child(even) {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        margin-bottom: 65px;
+    }
+
+    .experience-card:nth-child(even) .experience-image {
+        order: 0;
+    }
+
+    .experience-image img {
+        height: 320px;
+    }
+
+    .experience-content {
+        padding: 5px 0;
+    }
+
+    .experience-content h2 {
+        font-size: 42px;
+    }
+
+    .experience-content p {
+        font-size: 15px;
+    }
+
+    .experience-label {
+        margin-bottom: 18px;
+    }
+
+    /* Original responsive rules: line 2088 */
+    .dining-hero {
+        min-height: 85vh;
+        padding: 120px 7% 60px;
+    }
+
+    .dining-hero h1 {
+        font-size: clamp(40px, 10vw, 60px);
+    }
+
+    .dining-hero .hero-description {
+        font-size: 13px;
+    }
+
+    .dining-hero .eyebrow {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    /* Original responsive rules: line 2204 */
+    .menu-grid {
+        grid-template-columns: 1fr;
+        max-width: 550px;
+        gap: 40px;
+    }
+
+    .seasonal-menu {
+        padding: 75px 7%;
+    }
+
+    .menu-category h3 {
+        font-size: 30px;
+    }
+
+    /* Original responsive rules: line 2282 */
+    .wellness-hero {
+        min-height: 85vh;
+        padding: 120px 7% 60px;
+    }
+
+    .wellness-hero h1 {
+        font-size: clamp(40px, 10vw, 60px);
+    }
+
+    .wellness-hero .hero-description {
+        font-size: 13px;
+    }
+
+    .wellness-hero .eyebrow {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    /* Original responsive rules: line 2305 */
+    .experience-image img[src="images/spa-treatment.jpg"] {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+
+    .experience-image:has(img[src="images/spa-treatment.jpg"]) {
+        height: auto;
+        aspect-ratio: auto;
+    }
+
+    /* Original responsive rules: line 2380 */
+    .gallery-hero {
+        min-height: 65vh;
+        padding: 120px 7% 60px;
+    }
+
+    .gallery-hero h1 {
+        font-size: clamp(38px, 9vw, 60px);
+    }
+
+    .gallery-hero .hero-description {
+        font-size: 13px;
+    }
+
+    .gallery-hero .eyebrow {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    /* Original responsive rules: line 2492 */
+    .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .gallery-filters {
+        gap: 15px;
+    }
+
+    /* Original responsive rules: line 2613 */
+    .contact-hero {
+        min-height: 70vh;
+        padding: 120px 6% 60px;
+    }
+
+    /* Original responsive rules: line 2785 */
+    .contact-section {
+        grid-template-columns: 1fr;
+        gap: 45px;
+        padding: 20px 6% 70px;
+    }
+
+    .contact-form-wrapper {
+        padding: 30px;
+    }
+
+    /* Original responsive rules: line 2919 */
+    .reservations-hero {
+        min-height: 75vh;
+        padding: 120px 20px 60px;
+    }
+
+    .reservations-hero h1 {
+        font-size: clamp(36px, 7vw, 54px);
+    }
+
+    .reservations-hero .hero-description {
+        font-size: 14px;
+    }
+
+    /* Original responsive rules: line 3132 */
+    .reservation-section {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 20px 30px 70px;
+    }
+
+    .reservation-summary {
+        position: static;
+    }
+}
+
+@media screen and (width <= 600px) and (width > 480px) {
+
+    /* Original responsive rules: line 573 */
+    .signature-section {
+        padding: 90px 6%;
+    }
+
+    .signature-grid {
+        gap: 25px;
+    }
+
+    .signature-card:nth-child(2) {
+        margin-top: 40px;
+    }
+
+    /* Original responsive rules: line 589 */
+    .signature-section {
+        padding: 70px 7%;
+    }
+
+    .signature-heading {
+        margin-bottom: 45px;
+    }
+
+    .signature-grid {
+        grid-template-columns: 1fr;
+        gap: 55px;
+    }
+
+    .signature-card:nth-child(2) {
+        margin-top: 0;
+    }
+
+    .signature-image img {
+        aspect-ratio: 4 / 3;
+    }
+
+    /* Original responsive rules: line 705 */
+    .nature-section {
+        background-attachment: scroll;
+        min-height: 75vh;
+    }
+
+    /* Original responsive rules: line 712 */
+    .nature-section {
+        min-height: 70vh;
+        padding: 80px 25px;
+    }
+
+    .nature-content h2 {
+        font-size: clamp(40px, 9vw, 55px);
+    }
+
+    .nature-description {
+        font-size: 13px;
+    }
+
+    .nature-line {
+        height: 35px;
+    }
+
+    .nature-button {
+        padding: 17px 22px;
+        font-size: 10px;
+    }
+
+    /* Original responsive rules: line 813 */
+    
+
+    .reservation-content h2 {
+        font-size: clamp(42px, 10vw, 60px);
+    }
+
+    .reservation-description {
+        font-size: 13px;
+    }
+
+    .reservation-button {
+        padding: 18px 28px;
+        font-size: 10px;
+    }
+
+    /* Original responsive rules: line 998 */
+    .footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 50px;
+    }
+
+    /* Original responsive rules: line 1005 */
+    .site-footer {
+        padding: 60px 7% 25px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .footer-bottom {
+        margin-top: 40px;
+    }
+
+    /* Original responsive rules: line 1036 */
+    .hero h1 {
+        font-size: 72px;
+    }
+
+    .hero-content {
+        width: 90%;
+        max-width: 800px;
+    }
+
+    .welcome-section {
+        padding: 100px 7%;
+    }
+
+    .welcome-content h2 {
+        font-size: 58px;
+    }
+
+    .editorial-grid {
+        gap: 40px;
+    }
+
+    .editorial-content h2 {
+        font-size: 48px;
+    }
+
+    /* Original responsive rules: line 1069 */
+    .hero h1 {
+        font-size: clamp(36px, 9vw, 52px);
+        line-height: 1.15;
+    }
+
+    .hero-content {
+        width: 90%;
+        padding: 0 15px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .hero-button {
+        padding: 16px 24px;
+        font-size: 10px;
+    }
+
+    .welcome-section {
+        padding: 80px 7%;
+    }
+
+    .welcome-content h2 {
+        font-size: 42px;
+    }
+
+    .welcome-content p {
+        font-size: 14px;
+        line-height: 1.9;
+    }
+
+    .editorial-section {
+        padding: 70px 7%;
+    }
+
+    .editorial-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .editorial-content h2 {
+        font-size: 42px;
+    }
+
+    .editorial-small-image {
+        width: 100%;
+        margin: 30px 0 0;
+    }
+
+    .editorial-description {
+        font-size: 14px;
+        line-height: 1.9;
+    }
+
+    /* Original responsive rules: line 1132 */
+    .signature-section {
+        padding: 100px 7%;
+    }
+
+    .signature-heading h2 {
+        font-size: 58px;
+    }
+
+    .signature-grid {
+        gap: 25px;
+    }
+
+    .signature-card h3 {
+        font-size: 32px;
+    }
+
+    .nature-content h2 {
+        font-size: 64px;
+    }
+
+    .reservation-content h2 {
+        font-size: 64px;
+    }
+
+    /* Original responsive rules: line 1164 */
+    .signature-section {
+        padding: 80px 7%;
+    }
+
+    .signature-heading h2 {
+        font-size: 42px;
+        line-height: 1.15;
+    }
+
+    .signature-description {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .signature-grid {
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+
+    .signature-card,
+    .signature-card:nth-child(2) {
+        margin-top: 0;
+        transform: none;
+    }
+
+    .signature-image img {
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        object-fit: cover;
+    }
+
+    .signature-card h3 {
+        font-size: 36px;
+    }
+
+    .signature-card p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    /* Immersive Nature Section */
+
+    .nature-section {
+        min-height: 600px;
+        height: auto;
+        padding: 80px 7%;
+        background-attachment: scroll;
+        background-position: center;
+    }
+
+    .nature-content {
+        width: 100%;
+    }
+
+    .nature-content h2 {
+        font-size: clamp(36px, 8vw, 48px);
+        line-height: 1.15;
+    }
+
+    .nature-description {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .nature-button {
+        padding: 16px 22px;
+        font-size: 10px;
+    }
+
+    /* Reservation Section */
+
+    
+
+    .reservation-content {
+        width: 100%;
+    }
+
+    .reservation-content h2 {
+        font-size: 46px;
+        line-height: 1.15;
+    }
+
+    .reservation-description {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .reservation-button {
+        padding: 18px 28px;
+        font-size: 10px;
+    }
+
+    /* Original responsive rules: line 1274 */
+    .site-header {
+        position: relative;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        padding: 20px 6%;
+        background-color: #213c32;
+        z-index: 1000;
+    }
+
+    .site-header .logo {
+        color: #f3f0e7;
+    }
+
+    /* Hamburger Button */
+
+    .menu-toggle {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 6px;
+        width: 44px;
+        height: 44px;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+    }
+
+    .menu-toggle span {
+        display: block;
+        width: 27px;
+        height: 2px;
+        background-color: #c5ad80;
+        transition: transform 0.4s ease,
+                    opacity 0.4s ease;
+    }
+
+    /* Dropdown Navigation */
+
+    .site-header .navigation {
+        display: none;
+        position: static;
+        width: 100%;
+        background-color: #213c32;
+        padding: 25px 0;
+    }
+
+    .site-header .navigation.active {
+        display: block;
+    }
+
+    .navigation ul {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        padding: 0;
+        margin: 0;
+    }
+
+    .navigation a {
+        color: #f3f0e7;
+        font-size: 13px;
+        letter-spacing: 2px;
+    }
+
+    /* Reservation Button */
+
+    .site-header .reserve-button {
+        display: none;
+    }
+
+    .site-header .navigation.active + .reserve-button {
+        display: block;
+        width: 100%;
+        text-align: center;
+        margin: 10px 0 15px;
+        padding: 16px 20px;
+        background-color: #c5ad80;
+        color: #213c32;
+    }
+
+    /* Hamburger Animation */
+
+    .menu-toggle.active span:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+
+    .menu-toggle.active span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu-toggle.active span:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+
+    /* Original responsive rules: line 1447 */
+    .stay-hero {
+        min-height: 75vh;
+        padding: 70px 7%;
+    }
+
+    .stay-hero h1 {
+        font-size: 52px;
+    }
+
+    .stay-hero-description {
+        font-size: 13px;
+    }
+
+    .stay-hero .eyebrow {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    .stay-hero-button {
+        padding: 17px 25px;
+        font-size: 10px;
+    }
+
+    /* Original responsive rules: line 1530 */
+    .stay-intro {
+        padding: 70px 7%;
+    }
+
+    .stay-intro h2 {
+        font-size: 48px;
+    }
+
+    .stay-intro .eyebrow {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .stay-intro-description {
+        font-size: 13px;
+    }
+
+    .stay-intro-line {
+        height: 40px;
+    }
+
+    /* Original responsive rules: line 1690 */
+    .room-showcase {
+        padding: 20px 7% 70px;
+    }
+
+    .room-row {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        margin-bottom: 65px;
+    }
+
+    .room-image img {
+        height: 320px;
+    }
+
+    .room-reverse .room-image {
+        order: 0;
+    }
+
+    .room-reverse .room-content {
+        order: 0;
+    }
+
+    .room-content {
+        padding: 10px 0;
+    }
+
+    .room-content h2 {
+        font-size: 42px;
+    }
+
+    .room-amenities {
+        gap: 15px;
+    }
+
+    .room-amenities li {
+        font-size: 12px;
+    }
+
+    /* Original responsive rules: line 1795 */
+    .stay-cta {
+        padding: 65px 7% 75px;
+    }
+
+    .stay-cta h2 {
+        font-size: 46px;
+    }
+
+    .stay-cta-description {
+        font-size: 14px;
+    }
+
+    .stay-cta-line {
+        height: 40px;
+    }
+
+    .stay-cta-button {
+        padding: 18px 25px;
+    }
+
+    /* Original responsive rules: line 1845 */
+    .experiences-hero {
+        min-height: 90vh;
+        padding: 120px 24px 60px;
+    }
+
+    .experiences-hero h1 {
+        font-size: clamp(42px, 10vw, 65px);
+    }
+
+    .experiences-hero .hero-description {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    /* Original responsive rules: line 1884 */
+    .experiences-hero h1 {
+        font-size: clamp(42px, 10vw, 65px);
+        letter-spacing: -1px;
+    }
+
+    /* Original responsive rules: line 1990 */
+    .experiences-collection {
+        padding: 20px 7% 80px;
+    }
+
+    .experience-card,
+    .experience-card:nth-child(even) {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        margin-bottom: 65px;
+    }
+
+    .experience-card:nth-child(even) .experience-image {
+        order: 0;
+    }
+
+    .experience-image img {
+        height: 320px;
+    }
+
+    .experience-content {
+        padding: 5px 0;
+    }
+
+    .experience-content h2 {
+        font-size: 42px;
+    }
+
+    .experience-content p {
+        font-size: 15px;
+    }
+
+    .experience-label {
+        margin-bottom: 18px;
+    }
+
+    /* Original responsive rules: line 2088 */
+    .dining-hero {
+        min-height: 85vh;
+        padding: 120px 7% 60px;
+    }
+
+    .dining-hero h1 {
+        font-size: clamp(40px, 10vw, 60px);
+    }
+
+    .dining-hero .hero-description {
+        font-size: 13px;
+    }
+
+    .dining-hero .eyebrow {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    /* Original responsive rules: line 2204 */
+    .menu-grid {
+        grid-template-columns: 1fr;
+        max-width: 550px;
+        gap: 40px;
+    }
+
+    .seasonal-menu {
+        padding: 75px 7%;
+    }
+
+    .menu-category h3 {
+        font-size: 30px;
+    }
+
+    /* Original responsive rules: line 2282 */
+    .wellness-hero {
+        min-height: 85vh;
+        padding: 120px 7% 60px;
+    }
+
+    .wellness-hero h1 {
+        font-size: clamp(40px, 10vw, 60px);
+    }
+
+    .wellness-hero .hero-description {
+        font-size: 13px;
+    }
+
+    .wellness-hero .eyebrow {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    /* Original responsive rules: line 2305 */
+    .experience-image img[src="images/spa-treatment.jpg"] {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+
+    .experience-image:has(img[src="images/spa-treatment.jpg"]) {
+        height: auto;
+        aspect-ratio: auto;
+    }
+
+    /* Original responsive rules: line 2380 */
+    .gallery-hero {
+        min-height: 65vh;
+        padding: 120px 7% 60px;
+    }
+
+    .gallery-hero h1 {
+        font-size: clamp(38px, 9vw, 60px);
+    }
+
+    .gallery-hero .hero-description {
+        font-size: 13px;
+    }
+
+    .gallery-hero .eyebrow {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    /* Original responsive rules: line 2492 */
+    .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .gallery-filters {
+        gap: 15px;
+    }
+
+    /* Original responsive rules: line 2502 */
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-section {
+        padding: 10px 6% 60px;
+    }
+
+    .gallery-filters {
+        gap: 10px;
+        margin-bottom: 30px;
+    }
+
+    .filter-btn {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    /* Original responsive rules: line 2577 */
+    .lightbox {
+        padding: 15px;
+    }
+
+    .lightbox img {
+        max-width: 100%;
+    }
+
+    #lightbox-caption {
+        font-size: 24px;
+    }
+
+    /* Original responsive rules: line 2613 */
+    .contact-hero {
+        min-height: 70vh;
+        padding: 120px 6% 60px;
+    }
+
+    /* Original responsive rules: line 2785 */
+    .contact-section {
+        grid-template-columns: 1fr;
+        gap: 45px;
+        padding: 20px 6% 70px;
+    }
+
+    .contact-form-wrapper {
+        padding: 30px;
+    }
+
+    /* Original responsive rules: line 2919 */
+    .reservations-hero {
+        min-height: 75vh;
+        padding: 120px 20px 60px;
+    }
+
+    .reservations-hero h1 {
+        font-size: clamp(36px, 7vw, 54px);
+    }
+
+    .reservations-hero .hero-description {
+        font-size: 14px;
+    }
+
+    /* Original responsive rules: line 3132 */
+    .reservation-section {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 20px 30px 70px;
+    }
+
+    .reservation-summary {
+        position: static;
+    }
+
+    /* Original responsive rules: line 3144 */
+    .reservation-section {
+        padding: 15px 20px 60px;
+    }
+
+    .reservation-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .reservation-summary-content {
+        padding: 25px;
+    }
+
+    .reservation-summary img {
+        height: auto;
+    }
+
+    #reservations {
+        padding-top: 60px;
+        padding-bottom: 30px;
+    }
+}
+
+@media screen and (width <= 480px) {
+
+    /* Original responsive rules: line 573 */
+    .signature-section {
+        padding: 90px 6%;
+    }
+
+    .signature-grid {
+        gap: 25px;
+    }
+
+    .signature-card:nth-child(2) {
+        margin-top: 40px;
+    }
+
+    /* Original responsive rules: line 589 */
+    .signature-section {
+        padding: 70px 7%;
+    }
+
+    .signature-heading {
+        margin-bottom: 45px;
+    }
+
+    .signature-grid {
+        grid-template-columns: 1fr;
+        gap: 55px;
+    }
+
+    .signature-card:nth-child(2) {
+        margin-top: 0;
+    }
+
+    .signature-image img {
+        aspect-ratio: 4 / 3;
+    }
+
+    /* Original responsive rules: line 705 */
+    .nature-section {
+        background-attachment: scroll;
+        min-height: 75vh;
+    }
+
+    /* Original responsive rules: line 712 */
+    .nature-section {
+        min-height: 70vh;
+        padding: 80px 25px;
+    }
+
+    .nature-content h2 {
+        font-size: clamp(40px, 9vw, 55px);
+    }
+
+    .nature-description {
+        font-size: 13px;
+    }
+
+    .nature-line {
+        height: 35px;
+    }
+
+    .nature-button {
+        padding: 17px 22px;
+        font-size: 10px;
+    }
+
+    /* Original responsive rules: line 813 */
+    
+
+    .reservation-content h2 {
+        font-size: clamp(42px, 10vw, 60px);
+    }
+
+    .reservation-description {
+        font-size: 13px;
+    }
+
+    .reservation-button {
+        padding: 18px 28px;
+        font-size: 10px;
+    }
+
+    /* Original responsive rules: line 998 */
+    .footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 50px;
+    }
+
+    /* Original responsive rules: line 1005 */
+    .site-footer {
+        padding: 60px 7% 25px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .footer-bottom {
+        margin-top: 40px;
+    }
+
+    /* Original responsive rules: line 1036 */
+    .hero h1 {
+        font-size: 72px;
+    }
+
+    .hero-content {
+        width: 90%;
+        max-width: 800px;
+    }
+
+    .welcome-section {
+        padding: 100px 7%;
+    }
+
+    .welcome-content h2 {
+        font-size: 58px;
+    }
+
+    .editorial-grid {
+        gap: 40px;
+    }
+
+    .editorial-content h2 {
+        font-size: 48px;
+    }
+
+    /* Original responsive rules: line 1069 */
+    .hero h1 {
+        font-size: clamp(36px, 9vw, 52px);
+        line-height: 1.15;
+    }
+
+    .hero-content {
+        width: 90%;
+        padding: 0 15px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .hero-button {
+        padding: 16px 24px;
+        font-size: 10px;
+    }
+
+    .welcome-section {
+        padding: 80px 7%;
+    }
+
+    .welcome-content h2 {
+        font-size: 42px;
+    }
+
+    .welcome-content p {
+        font-size: 14px;
+        line-height: 1.9;
+    }
+
+    .editorial-section {
+        padding: 70px 7%;
+    }
+
+    .editorial-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .editorial-content h2 {
+        font-size: 42px;
+    }
+
+    .editorial-small-image {
+        width: 100%;
+        margin: 30px 0 0;
+    }
+
+    .editorial-description {
+        font-size: 14px;
+        line-height: 1.9;
+    }
+
+    /* Original responsive rules: line 1132 */
+    .signature-section {
+        padding: 100px 7%;
+    }
+
+    .signature-heading h2 {
+        font-size: 58px;
+    }
+
+    .signature-grid {
+        gap: 25px;
+    }
+
+    .signature-card h3 {
+        font-size: 32px;
+    }
+
+    .nature-content h2 {
+        font-size: 64px;
+    }
+
+    .reservation-content h2 {
+        font-size: 64px;
+    }
+
+    /* Original responsive rules: line 1164 */
+    .signature-section {
+        padding: 80px 7%;
+    }
+
+    .signature-heading h2 {
+        font-size: 42px;
+        line-height: 1.15;
+    }
+
+    .signature-description {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .signature-grid {
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+
+    .signature-card,
+    .signature-card:nth-child(2) {
+        margin-top: 0;
+        transform: none;
+    }
+
+    .signature-image img {
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        object-fit: cover;
+    }
+
+    .signature-card h3 {
+        font-size: 36px;
+    }
+
+    .signature-card p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    /* Immersive Nature Section */
+
+    .nature-section {
+        min-height: 600px;
+        height: auto;
+        padding: 80px 7%;
+        background-attachment: scroll;
+        background-position: center;
+    }
+
+    .nature-content {
+        width: 100%;
+    }
+
+    .nature-content h2 {
+        font-size: clamp(36px, 8vw, 48px);
+        line-height: 1.15;
+    }
+
+    .nature-description {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .nature-button {
+        padding: 16px 22px;
+        font-size: 10px;
+    }
+
+    /* Reservation Section */
+
+    
+
+    .reservation-content {
+        width: 100%;
+    }
+
+    .reservation-content h2 {
+        font-size: 46px;
+        line-height: 1.15;
+    }
+
+    .reservation-description {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .reservation-button {
+        padding: 18px 28px;
+        font-size: 10px;
+    }
+
+    /* Original responsive rules: line 1274 */
+    .site-header {
+        position: relative;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        padding: 20px 6%;
+        background-color: #213c32;
+        z-index: 1000;
+    }
+
+    .site-header .logo {
+        color: #f3f0e7;
+    }
+
+    /* Hamburger Button */
+
+    .menu-toggle {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 6px;
+        width: 44px;
+        height: 44px;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+    }
+
+    .menu-toggle span {
+        display: block;
+        width: 27px;
+        height: 2px;
+        background-color: #c5ad80;
+        transition: transform 0.4s ease,
+                    opacity 0.4s ease;
+    }
+
+    /* Dropdown Navigation */
+
+    .site-header .navigation {
+        display: none;
+        position: static;
+        width: 100%;
+        background-color: #213c32;
+        padding: 25px 0;
+    }
+
+    .site-header .navigation.active {
+        display: block;
+    }
+
+    .navigation ul {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        padding: 0;
+        margin: 0;
+    }
+
+    .navigation a {
+        color: #f3f0e7;
+        font-size: 13px;
+        letter-spacing: 2px;
+    }
+
+    /* Reservation Button */
+
+    .site-header .reserve-button {
+        display: none;
+    }
+
+    .site-header .navigation.active + .reserve-button {
+        display: block;
+        width: 100%;
+        text-align: center;
+        margin: 10px 0 15px;
+        padding: 16px 20px;
+        background-color: #c5ad80;
+        color: #213c32;
+    }
+
+    /* Hamburger Animation */
+
+    .menu-toggle.active span:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+
+    .menu-toggle.active span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu-toggle.active span:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+
+    /* Original responsive rules: line 1447 */
+    .stay-hero {
+        min-height: 75vh;
+        padding: 70px 7%;
+    }
+
+    .stay-hero h1 {
+        font-size: 52px;
+    }
+
+    .stay-hero-description {
+        font-size: 13px;
+    }
+
+    .stay-hero .eyebrow {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    .stay-hero-button {
+        padding: 17px 25px;
+        font-size: 10px;
+    }
+
+    /* Original responsive rules: line 1530 */
+    .stay-intro {
+        padding: 70px 7%;
+    }
+
+    .stay-intro h2 {
+        font-size: 48px;
+    }
+
+    .stay-intro .eyebrow {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .stay-intro-description {
+        font-size: 13px;
+    }
+
+    .stay-intro-line {
+        height: 40px;
+    }
+
+    /* Original responsive rules: line 1690 */
+    .room-showcase {
+        padding: 20px 7% 70px;
+    }
+
+    .room-row {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        margin-bottom: 65px;
+    }
+
+    .room-image img {
+        height: 320px;
+    }
+
+    .room-reverse .room-image {
+        order: 0;
+    }
+
+    .room-reverse .room-content {
+        order: 0;
+    }
+
+    .room-content {
+        padding: 10px 0;
+    }
+
+    .room-content h2 {
+        font-size: 42px;
+    }
+
+    .room-amenities {
+        gap: 15px;
+    }
+
+    .room-amenities li {
+        font-size: 12px;
+    }
+
+    /* Original responsive rules: line 1795 */
+    .stay-cta {
+        padding: 65px 7% 75px;
+    }
+
+    .stay-cta h2 {
+        font-size: 46px;
+    }
+
+    .stay-cta-description {
+        font-size: 14px;
+    }
+
+    .stay-cta-line {
+        height: 40px;
+    }
+
+    .stay-cta-button {
+        padding: 18px 25px;
+    }
+
+    /* Original responsive rules: line 1845 */
+    .experiences-hero {
+        min-height: 90vh;
+        padding: 120px 24px 60px;
+    }
+
+    .experiences-hero h1 {
+        font-size: clamp(42px, 10vw, 65px);
+    }
+
+    .experiences-hero .hero-description {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    /* Original responsive rules: line 1884 */
+    .experiences-hero h1 {
+        font-size: clamp(42px, 10vw, 65px);
+        letter-spacing: -1px;
+    }
+
+    /* Original responsive rules: line 1990 */
+    .experiences-collection {
+        padding: 20px 7% 80px;
+    }
+
+    .experience-card,
+    .experience-card:nth-child(even) {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        margin-bottom: 65px;
+    }
+
+    .experience-card:nth-child(even) .experience-image {
+        order: 0;
+    }
+
+    .experience-image img {
+        height: 320px;
+    }
+
+    .experience-content {
+        padding: 5px 0;
+    }
+
+    .experience-content h2 {
+        font-size: 42px;
+    }
+
+    .experience-content p {
+        font-size: 15px;
+    }
+
+    .experience-label {
+        margin-bottom: 18px;
+    }
+
+    /* Original responsive rules: line 2088 */
+    .dining-hero {
+        min-height: 85vh;
+        padding: 120px 7% 60px;
+    }
+
+    .dining-hero h1 {
+        font-size: clamp(40px, 10vw, 60px);
+    }
+
+    .dining-hero .hero-description {
+        font-size: 13px;
+    }
+
+    .dining-hero .eyebrow {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    /* Original responsive rules: line 2204 */
+    .menu-grid {
+        grid-template-columns: 1fr;
+        max-width: 550px;
+        gap: 40px;
+    }
+
+    .seasonal-menu {
+        padding: 75px 7%;
+    }
+
+    .menu-category h3 {
+        font-size: 30px;
+    }
+
+    /* Original responsive rules: line 2282 */
+    .wellness-hero {
+        min-height: 85vh;
+        padding: 120px 7% 60px;
+    }
+
+    .wellness-hero h1 {
+        font-size: clamp(40px, 10vw, 60px);
+    }
+
+    .wellness-hero .hero-description {
+        font-size: 13px;
+    }
+
+    .wellness-hero .eyebrow {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    /* Original responsive rules: line 2305 */
+    .experience-image img[src="images/spa-treatment.jpg"] {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+
+    .experience-image:has(img[src="images/spa-treatment.jpg"]) {
+        height: auto;
+        aspect-ratio: auto;
+    }
+
+    /* Original responsive rules: line 2380 */
+    .gallery-hero {
+        min-height: 65vh;
+        padding: 120px 7% 60px;
+    }
+
+    .gallery-hero h1 {
+        font-size: clamp(38px, 9vw, 60px);
+    }
+
+    .gallery-hero .hero-description {
+        font-size: 13px;
+    }
+
+    .gallery-hero .eyebrow {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    /* Original responsive rules: line 2492 */
+    .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .gallery-filters {
+        gap: 15px;
+    }
+
+    /* Original responsive rules: line 2502 */
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-section {
+        padding: 10px 6% 60px;
+    }
+
+    .gallery-filters {
+        gap: 10px;
+        margin-bottom: 30px;
+    }
+
+    .filter-btn {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    /* Original responsive rules: line 2577 */
+    .lightbox {
+        padding: 15px;
+    }
+
+    .lightbox img {
+        max-width: 100%;
+    }
+
+    #lightbox-caption {
+        font-size: 24px;
+    }
+
+    /* Original responsive rules: line 2613 */
+    .contact-hero {
+        min-height: 70vh;
+        padding: 120px 6% 60px;
+    }
+
+    /* Original responsive rules: line 2785 */
+    .contact-section {
+        grid-template-columns: 1fr;
+        gap: 45px;
+        padding: 20px 6% 70px;
+    }
+
+    .contact-form-wrapper {
+        padding: 30px;
+    }
+
+    /* Original responsive rules: line 2797 */
+    .contact-form-wrapper {
+        padding: 22px;
+    }
+
+    .contact-form input,
+    .contact-form select,
+    .contact-form textarea {
+        font-size: 16px;
+    }
+
+    /* Original responsive rules: line 2919 */
+    .reservations-hero {
+        min-height: 75vh;
+        padding: 120px 20px 60px;
+    }
+
+    .reservations-hero h1 {
+        font-size: clamp(36px, 7vw, 54px);
+    }
+
+    .reservations-hero .hero-description {
+        font-size: 14px;
+    }
+
+    /* Original responsive rules: line 3132 */
+    .reservation-section {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 20px 30px 70px;
+    }
+
+    .reservation-summary {
+        position: static;
+    }
+
+    /* Original responsive rules: line 3144 */
+    .reservation-section {
+        padding: 15px 20px 60px;
+    }
+
+    .reservation-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .reservation-summary-content {
+        padding: 25px;
+    }
+
+    .reservation-summary img {
+        height: auto;
+    }
+
+    #reservations {
+        padding-top: 60px;
+        padding-bottom: 30px;
+    }
+}

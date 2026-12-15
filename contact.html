@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Discover Aurelia Retreat, a luxury mountain and lakeside sanctuary where nature meets refined elegance.">
+
+    <title>Contact | Aurelia Retreat</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- External Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- External JavaScript -->
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header and Navigation -->
+    <header class="site-header">
+
+        <a href="index.html" class="logo">
+            <span class="logo-name">AURELIA</span>
+            <span class="logo-subtitle">RETREAT</span>
+        </a>
+        <!-- Mobile Menu Button -->
+        
+<button class="menu-toggle"
+type="button"
+aria-label="Open navigation menu"
+aria-expanded="false"
+aria-controls="main-navigation">
+<span></span>
+<span></span>
+<span></span>
+</button>
+
+<nav class="navigation" id="main-navigation" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="accommodations.html">Stay</a></li>
+                <li><a href="experiences.html">Experiences</a></li>
+                <li><a href="dining.html">Dining</a></li>
+                <li><a href="wellness.html">Wellness</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+
+        <a href="reservations.html" class="reserve-button">
+            Reserve Your Stay
+        </a>
+
+    </header>
+
+    <main>
+            <!-- Contact Hero -->
+<section class="contact-hero">
+
+    <div class="stay-hero-content">
+
+        <p class="eyebrow">
+            WE WOULD LOVE TO HEAR FROM YOU
+        </p>
+
+        <h1>
+            Every journey begins with<br>
+            <em>a conversation.</em>
+        </h1>
+
+        <p class="hero-description">
+            Whether you're planning your escape or simply
+            curious, we're here to make every detail
+            extraordinary.
+        </p>
+
+        <a href="#contact" class="hero-button">
+            Get in Touch
+        </a>
+
+    </div>
+
+</section>
+
+<!-- Contact Introduction -->
+<section class="stay-intro" id="contact">
+
+    <div class="section-line"></div>
+
+    <p class="eyebrow">LET'S CONNECT</p>
+
+    <h2>
+        Your escape<br>
+        <em>begins here.</em>
+    </h2>
+
+    <p>
+        From planning your perfect getaway to arranging
+        thoughtful details for your stay, our dedicated
+        team is here to help. Reach out to us and let
+        your Aurelia experience begin.
+    </p>
+
+</section>
+
+<!-- Contact Information and Form -->
+<section class="contact-section">
+
+    <div class="contact-information">
+
+        <p class="eyebrow">AT YOUR SERVICE</p>
+
+        <h2>Get in <em>touch.</em></h2>
+
+        <p class="contact-description">
+            Whether you have a question about your stay,
+            a special occasion to celebrate, or simply
+            wish to know more, we would love to hear
+            from you.
+        </p>
+
+        <div class="contact-detail">
+            <h3>Our Location</h3>
+            <p>Aurelia Retreat<br>
+            White Mountains, New Hampshire, USA</p>
+        </div>
+
+        <div class="contact-detail">
+            <h3>Email Us</h3>
+            <p><a href="mailto:hello@aureliaretreat.example">hello@aureliaretreat.example</a></p>
+        </div>
+
+        <div class="contact-detail">
+            <h3>Call Us</h3>
+            <p><a href="tel:+16035550148">+1 (603) 555-0148</a></p>
+        </div>
+
+        <div class="contact-detail">
+            <h3>Guest Services</h3>
+            <p>Monday – Sunday<br>
+            8:00 AM – 8:00 PM</p>
+        </div>
+
+    </div>
+
+    <div class="contact-form-wrapper">
+
+        <p class="eyebrow">A PERSONAL CONNECTION</p>
+
+        <h2>Send us a <em>message.</em></h2>
+
+        <form id="contact-form" class="contact-form">
+
+            <div class="form-group">
+                <label for="full-name">Full Name</label>
+                <input type="text" id="full-name"
+                       name="full-name"
+                       placeholder="Your full name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email"
+                       name="email"
+                       placeholder="Your email address" required>
+            </div>
+
+            <div class="form-group">
+                <label for="subject">How can we help?</label>
+                <select id="subject" name="subject" required>
+                    <option value="">Select a subject</option>
+                    <option value="general">General Inquiry</option>
+                    <option value="reservation">Reservations</option>
+                    <option value="dining">Dining Experiences</option>
+                    <option value="wellness">Spa &amp; Wellness</option>
+                    <option value="events">Special Occasions</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Your Message</label>
+                <textarea id="message" name="message"
+                          rows="5"
+                          placeholder="Tell us how we can help..."
+                          required></textarea>
+            </div>
+
+            <button type="submit" class="contact-submit">
+                Send Message &rarr;
+            </button>
+
+            <p id="contact-feedback" role="status"></p>
+
+        </form>
+
+    </div>
+
+</section>
+
+</main>
+
+    <!-- Website Footer -->
+<footer class="site-footer">
+
+    <div class="footer-grid">
+
+        <!-- Brand Information -->
+        <div class="footer-brand">
+
+            <a href="index.html" class="logo">
+                <span class="logo-name">AURELIA</span>
+                <span class="logo-subtitle">RETREAT</span>
+            </a>
+
+            <p class="footer-tagline">
+                Somewhere between nature and luxury.
+            </p>
+
+            <p class="footer-description">
+                A sanctuary for slower days, meaningful
+                moments, and extraordinary escapes.
+            </p>
+
+        </div>
+
+        <!-- Explore Links -->
+        <div class="footer-links">
+
+            <h3>Explore</h3>
+
+            <ul>
+                <li><a href="index.html">Our Retreat</a></li>
+                <li><a href="accommodations.html">Accommodations</a></li>
+                <li><a href="experiences.html">Experiences</a></li>
+                <li><a href="dining.html">Dining</a></li>
+                <li><a href="wellness.html">Wellness</a></li>
+            </ul>
+
+        </div>
+
+        <!-- Guest Services -->
+        <div class="footer-links">
+
+            <h3>Guest Services</h3>
+
+            <ul>
+                <li><a href="reservations.html">Reservations</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="credits.html">Photo Credits</a></li>
+            </ul>
+
+        </div>
+
+        <!-- Newsletter -->
+        <div class="footer-newsletter">
+
+            <h3>Letters from Aurelia</h3>
+
+            <p>
+                A little inspiration for your next escape.
+            </p>
+
+            <form class="newsletter-form" id="newsletter-form">
+
+                <input type="email"
+                       name="email"
+                       placeholder="Your email address"
+                       aria-label="Your email address"
+                       required>
+
+                <button type="submit">
+                    Subscribe &rarr;
+                </button>
+
+            </form>
+
+            <p id="newsletter-message" aria-live="polite"></p>
+
+        </div>
+
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+
+        <p>
+            &copy; 2026 Aurelia Retreat. All rights reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
